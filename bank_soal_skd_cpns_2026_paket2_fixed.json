@@ -1,0 +1,2156 @@
+{
+  "metadata": {
+    "judul": "Bank Soal Simulasi SKD CPNS 2026 - Paket 2",
+    "acuan": "KepmenPANRB Nomor 674 Tahun 2026",
+    "versi": "2.0",
+    "durasi_menit": 100,
+    "total_soal": 110,
+    "rincian": {
+      "TWK": 30,
+      "TIU": 35,
+      "TKP": 45
+    }
+  },
+  "soal": [
+    {
+      "id": 1,
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "pertanyaan": "Sebuah komunitas pemuda di wilayah perbatasan negara rutin menggelar festival seni lintas etnis yang melibatkan warga lokal dan pendatang untuk mempererat solidaritas sosial. Inisiatif tersebut merupakan aktualisasi nasionalisme yang berfokus pada ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Penyeragaman ekspresi budaya daerah agar mudah diawasi pemerintah",
+        "B": "Penguatan kohesi sosial dan penghargaan terhadap keberagaman guna menjaga persatuan bangsa",
+        "C": "Upaya membatasi interaksi warga perbatasan dengan budaya luar negeri",
+        "D": "Kompetisi antar-etnis untuk menentukan budaya paling unggul di wilayah perbatasan",
+        "E": "Pemenuhan agenda pariwisata semata tanpa nilai kebangsaan"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Nasionalisme Indonesia (KepmenPANRB 674/2026) menekankan penghargaan terhadap keberagaman dan komitmen menjaga persatuan bangsa, bukan penyeragaman (A) atau kompetisi keunggulan etnis (D)."
+    },
+    {
+      "id": 2,
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "pertanyaan": "Deklarasi Djuanda pada 13 Desember 1957 memiliki arti sangat penting bagi penguatan nasionalisme dan wawasan nusantara Indonesia karena ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menetapkan bahasa Indonesia sebagai bahasa resmi ASEAN",
+        "B": "Menyatakan bahwa laut di antara pulau-pulau Indonesia bukan pemisah, melainkan penghubung yang menyatukan wilayah kedaulatan NKRI",
+        "C": "Menghapus batas wilayah laut teritorial dengan negara tetangga",
+        "D": "Memindahkan pusat pemerintahan Indonesia ke wilayah tengah nusantara",
+        "E": "Membentuk organisasi pertahanan maritim bersama negara-negara Asia"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Ingat esensi Deklarasi Djuanda (1957): konsep Negara Kepulauan (Archipelagic State) yang menegaskan laut antarpulau adalah penghubung dan satu kesatuan wilayah NKRI, yang kemudian diakui dalam UNCLOS 1982."
+    },
+    {
+      "id": 3,
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "pertanyaan": "Dalam kehidupan bermasyarakat yang majemuk, sikap etnosentrisme yang berlebihan dapat mengancam semangat nasionalisme karena ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Mendorong masyarakat untuk mempelajari banyak bahasa daerah lain",
+        "B": "Menumbuhkan perasaan bahwa budaya kelompok sendiri paling superior sehingga memicu eksklusivitas dan konflik sosial",
+        "C": "Memperkuat rasa cinta tanah air melalui pelestarian tradisi lokal",
+        "D": "Meningkatkan partisipasi warga dalam pembangunan nasional",
+        "E": "Menghilangkan identitas asli setiap suku bangsa di Indonesia"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Etnosentrisme berlebihan = menilai budaya lain berdasarkan standar budaya sendiri dan menganggap budaya sendiri paling unggul. Ini berlawanan dengan prinsip persatuan dalam keberagaman."
+    },
+    {
+      "id": 4,
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "pertanyaan": "Ketika terjadi bencana alam besar di provinsi lain yang jauh dari tempat tinggalnya, warga di berbagai daerah secara sukarela menggalang bantuan logistik dan tenaga medis tanpa memandang latar belakang suku maupun agama korban. Fenomena ini menunjukkan kuatnya ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Solidaritas primordial berbasis kesamaan asal daerah",
+        "B": "Kesadaran berbangsa dan rasa senasib sepenanggungan sebagai satu bangsa Indonesia",
+        "C": "Kewajiban hukum yang memaksa warga memberikan donasi",
+        "D": "Persaingan antarprovinsi dalam menunjukkan kepedulian sosial",
+        "E": "Ketergantungan penuh masyarakat terhadap bantuan luar negeri"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Rasa senasib sepenanggungan melampaui sekat daerah/suku/agama merupakan fondasi utama kesadaran berbangsa dan nasionalisme Indonesia."
+    },
+    {
+      "id": 5,
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "pertanyaan": "Sebagai ASN yang ditugaskan dalam tim kerja sama internasional untuk pengembangan riset teknologi, wujud sikap nasionalisme yang paling tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menolak seluruh transfer teknologi dari negara mitra karena dianggap mengancam kemandirian",
+        "B": "Menyerap ilmu dan teknologi secara selektif untuk kemajuan bangsa sambil tetap menjaga kepentingan strategis serta identitas nasional Indonesia",
+        "C": "Mengikuti seluruh kepentingan negara mitra tanpa mempertimbangkan dampak bagi dalam negeri",
+        "D": "Mengubah standar kerja nasional sepenuhnya mengikuti budaya negara mitra",
+        "E": "Menyembunyikan identitas sebagai perwakilan Indonesia agar terlihat netral"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Nasionalisme modern bersifat terbuka namun selektif: memanfaatkan kerja sama global untuk mempercepat tujuan nasional sambil tetap menjaga kepentingan dan jati diri bangsa."
+    },
+    {
+      "id": 6,
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "pertanyaan": "Peristiwa Rengasdengklok menjelang Proklamasi Kemerdekaan 17 Agustus 1945 memberikan pelajaran penting tentang semangat nasionalisme, yaitu ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Golongan muda dan golongan tua tidak pernah dapat mencapai kesepakatan",
+        "B": "Kemerdekaan Indonesia harus menunggu persetujuan resmi dari pemerintah kolonial",
+        "C": "Perbedaan cara pandang antargenerasi tetap bermuara pada satu tujuan luhur yang sama, yakni kemerdekaan dan kedaulatan bangsa",
+        "D": "Keputusan kenegaraan sebaiknya diambil tanpa melalui musyawarah",
+        "E": "Perjuangan kemerdekaan hanya dilakukan oleh kalangan pelajar di ibu kota"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Golongan muda (ingin proklamasi segera tanpa campur tangan Jepang) dan golongan tua (ingin persiapan matang lewat PPKI) memiliki tujuan yang sama: kemerdekaan Indonesia. Semangat persatuan akhirnya menyatukan keduanya."
+    },
+    {
+      "id": 7,
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "pertanyaan": "Seorang pegawai bagian verifikasi perizinan diminta oleh kerabat dekatnya untuk meloloskan berkas usaha yang belum memenuhi syarat analisis dampak lingkungan dengan janji akan segera menyusul dokumen tersebut bulan depan. Tindakan yang mencerminkan integritas adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Meloloskan berkas dengan catatan khusus karena percaya kerabatnya pasti menepati janji",
+        "B": "Menolak secara tegas namun sopan dan menjelaskan bahwa izin hanya dapat diterbitkan setelah seluruh persyaratan terpenuhi sesuai aturan",
+        "C": "Meminta rekan kerja lain yang memproses berkas tersebut agar tidak terlihat ada hubungan keluarga",
+        "D": "Menerbitkan izin sementara secara tidak resmi agar usaha kerabatnya bisa mulai berjalan",
+        "E": "Menghindari komunikasi dengan kerabat tersebut tanpa memberikan kejelasan status berkas"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Integritas menuntut keteguhan moral, kepatuhan prosedur, dan menolak nepotisme/favoritisme meskipun terhadap kerabat dekat."
+    },
+    {
+      "id": 8,
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "pertanyaan": "Dalam pengelolaan proyek pengadaan barang di instansi pemerintah, atasan langsung meminta Anda mengubah spesifikasi teknis secara diam-diam agar hanya satu perusahaan tertentu yang memenuhi syarat. Sikap berintegritas yang paling tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Mengikuti perintah atasan karena loyalitas terhadap pimpinan adalah yang utama",
+        "B": "Mengubah spesifikasi sebagian saja agar tidak terlalu mencolok saat diaudit",
+        "C": "Menolak permintaan tersebut secara sopan dengan menyampaikan dasar aturan pengadaan yang objektif, dan melaporkannya melalui saluran pengaduan internal jika tekanan terus berlanjut",
+        "D": "Menyebarkan percakapan dengan atasan tersebut ke media sosial agar publik mengetahui",
+        "E": "Langsung mengundurkan diri dari status PNS tanpa menyelesaikan persoalan"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Loyalitas ASN adalah kepada aturan hukum, bangsa, dan negara—bukan pada perintah atasan yang melanggar hukum (pengkondisian tender). Tolak secara profesional dan gunakan jalur whistleblowing resmi jika perlu."
+    },
+    {
+      "id": 9,
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "pertanyaan": "Seseorang dianggap memiliki integritas personal yang matang apabila terjadi keselarasan antara pikiran, perkataan, dan tindakan. Contoh konkret penerapan nilai tersebut dalam aktivitas kerja harian ASN adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menyampaikan pentingnya disiplin waktu dalam rapat, namun sering datang terlambat ketika pimpinan sedang dinas luar",
+        "B": "Bekerja sangat giat hanya menjelang periode penilaian kinerja tahunan",
+        "C": "Memenuhi target kinerja, menjaga kerahasiaan data, dan mematuhi jam kerja secara konsisten meskipun tanpa pengawasan atasan",
+        "D": "Membuat laporan capaian kerja yang sedikit dilebih-lebihkan agar unit kerja mendapat apresiasi",
+        "E": "Menegur rekan kerja yang melanggar aturan sambil tetap melakukan pelanggaran kecil sendiri"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Kata kunci integritas = konsistensi antara ucapan dan tindakan serta keteguhan moral saat diawasi maupun tidak diawasi."
+    },
+    {
+      "id": 10,
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "pertanyaan": "Saat melakukan pemeriksaan kualitas pekerjaan kontraktor di lapangan, Anda menemukan ketebalan lapisan aspal tidak sesuai dengan spesifikasi kontrak. Kontraktor menawarkan bantuan biaya operasional tim survei agar hasil uji tetap ditulis memenuhi syarat. Respons berintegritas yang wajib dilakukan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menerima tawaran tersebut selama kekurangannya dianggap masih tipis",
+        "B": "Menolak tawaran suap tersebut, mencatat temuan lapangan secara objektif sesuai data pengukuran aktual, dan melaporkannya kepada pejabat pembuat komitmen",
+        "C": "Meminta kontraktor memperbaiki sebagian titik saja tanpa mencatatnya dalam berita acara",
+        "D": "Menunda penulisan laporan hingga kontraktor memberikan penjelasan informal",
+        "E": "Menyerahkan seluruh keputusan kepada anggota tim lain agar tidak menanggung risiko"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Manipulasi data teknis demi suap merugikan negara dan membahayakan keselamatan publik. Integritas menuntut penolakan tegas dan pelaporan objektif berbasis fakta."
+    },
+    {
+      "id": 11,
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "pertanyaan": "Dalam kerangka pembangunan Zona Integritas menuju Wilayah Bebas dari Korupsi (WBK), prinsip utama yang harus ditanamkan pada setiap pegawai instansi adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menutup akses informasi publik agar kesalahan internal tidak diketahui masyarakat",
+        "B": "Transparansi prosedur, akuntabilitas kinerja, pencegahan gratifikasi, serta pelayanan prima tanpa pungutan liar",
+        "C": "Meningkatkan tarif retribusi layanan agar pendapatan instansi naik signifikan",
+        "D": "Mengurangi jumlah pengawasan eksternal agar birokrasi berjalan lebih leluasa",
+        "E": "Memberikan keistimewaan layanan bagi pejabat dan tokoh masyarakat tertentu"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Zona Integritas (WBK/WBBM) berfokus pada reformasi birokrasi melalui transparansi, akuntabilitas, anti-gratifikasi/pungli, dan peningkatan kualitas pelayanan publik."
+    },
+    {
+      "id": 12,
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "pertanyaan": "Anda secara tidak sengaja merusak salah satu komponen alat ukur laboratorium milik instansi saat melakukan kalibrasi mandiri. Tidak ada rekan kerja lain di ruangan tersebut. Sikap yang paling mencerminkan nilai tanggung jawab dan kejujuran adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menyimpan kembali alat tersebut ke lemari seolah-olah masih berfungsi normal",
+        "B": "Menyalahkan kondisi alat yang memang sudah tua kepada pengelola laboratorium",
+        "C": "Segera melaporkan kejadian tersebut secara jujur kepada penanggung jawab laboratorium dan bersedia mengikuti prosedur perbaikan atau penggantian yang berlaku",
+        "D": "Mencoba memperbaikinya sendiri secara diam-diam dengan lem agar tidak ketahuan",
+        "E": "Meminta rekan kerja yang memakai alat sebelumnya untuk ikut menanggung kesalahan"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Nilai kejujuran dan tanggung jawab dalam integritas diuji saat tidak ada saksi. Mengakui kekhilafan secara jujur dan siap bertanggung jawab sesuai prosedur adalah standar integritas tertinggi."
+    },
+    {
+      "id": 13,
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "pertanyaan": "Menurut Undang-Undang Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, keikutsertaan warga negara dalam upaya bela negara diselenggarakan melalui beberapa jalur berikut, KECUALI ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Pendidikan kewarganegaraan",
+        "B": "Pelatihan dasar kemiliteran secara wajib",
+        "C": "Pengabdian sebagai prajurit Tentara Nasional Indonesia secara sukarela atau wajib",
+        "D": "Pengabdian sesuai dengan profesi",
+        "E": "Keterlibatan aktif dalam politik praktis untuk memenangkan partai tertentu"
+      },
+      "kunci": "E",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pasal 6 ayat (2) UU No. 23/2019 menetapkan 4 jalur bela negara: (1) Pendidikan kewarganegaraan, (2) Pelatihan dasar kemiliteran wajib, (3) Pengabdian sebagai prajurit TNI, dan (4) Pengabdian sesuai profesi. Politik praktis jelas bukan jalur bela negara."
+    },
+    {
+      "id": 14,
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "pertanyaan": "Upaya menjaga kelestarian lingkungan hidup, mencegah kebakaran hutan, serta mengelola sumber daya alam secara berkelanjutan merupakan bentuk aktualisasi nilai bela negara, khususnya dalam aspek ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Cinta tanah air dengan menjaga ruang hidup dan keutuhan kekayaan alam bangsa",
+        "B": "Kepatuhan terhadap standar perdagangan internasional semata",
+        "C": "Pelatihan dasar kemiliteran di wilayah perbatasan",
+        "D": "Penguatan dominasi ekonomi perusahaan besar di sektor kehutanan",
+        "E": "Penolakan terhadap seluruh bentuk pembangunan infrastruktur"
+      },
+      "kunci": "A",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Indikator nilai 'Cinta Tanah Air' dalam bela negara mencakup menjaga tanah, air, lingkungan hidup, dan kekayaan alam Indonesia demi keberlangsungan generasi bangsa."
+    },
+    {
+      "id": 15,
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "pertanyaan": "Seorang guru ASN di daerah perbatasan menyusun materi pembelajaran kontekstual yang menanamkan nilai toleransi, cinta produk lokal, dan kesadaran sejarah perjuangan bangsa kepada murid-muridnya. Tindakan guru tersebut termasuk wujud bela negara melalui ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Komponen utama pertahanan militer",
+        "B": "Pengabdian sesuai profesi dan pembinaan kesadaran bela negara sejak dini",
+        "C": "Mobilisasi cadangan logistik nasional",
+        "D": "Penegakan hukum pidana di wilayah perbatasan",
+        "E": "Diplomasi pertahanan luar negeri"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Menjalankan profesi pendidik untuk membangun karakter kebangsaan generasi muda adalah contoh klasik bela negara melalui pengabdian sesuai profesi."
+    },
+    {
+      "id": 16,
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "pertanyaan": "Salah satu nilai dasar bela negara adalah 'memiliki kemampuan awal bela negara'. Contoh implementasi nyata kemampuan awal bela negara secara psikis dan fisik bagi ASN adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menjaga kebugaran jasmani, memiliki kecerdasan emosional, ulet, disiplin, serta tangguh menghadapi tekanan kerja",
+        "B": "Memiliki senjata api pribadi untuk melindungi keluarga di rumah",
+        "C": "Menghindari seluruh penugasan di luar kota yang berisiko tinggi",
+        "D": "Menguasai strategi perang konvensional tingkat perwira tinggi",
+        "E": "Bekerja lembur setiap hari tanpa memperhatikan kesehatan diri"
+      },
+      "kunci": "A",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Kemampuan awal bela negara terbagi dua: fisik (kesehatan & kebugaran jasmani) dan psikis (kecerdasan emosional, spiritual, integritas, ulet, pantang menyerah, disiplin)."
+    },
+    {
+      "id": 17,
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "pertanyaan": "Peredaran narkotika lintas negara merupakan bentuk ancaman nirmiliter yang sangat berbahaya bagi ketahanan nasional Indonesia karena ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Hanya merugikan sektor pariwisata di kota-kota besar",
+        "B": "Merusak kualitas kesehatan, moral, dan produktivitas generasi muda sebagai penerus bangsa",
+        "C": "Mengurangi jumlah ekspor hasil pertanian ke luar negeri",
+        "D": "Menyebabkan perubahan batas wilayah laut Indonesia",
+        "E": "Menghambat kerja sama pertukaran pelajar internasional"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Narkotika adalah ancaman nirmiliter berdimensi keselamatan umum dan SDM (proxy threat) yang melemahkan daya saing serta masa depan generasi bangsa."
+    },
+    {
+      "id": 18,
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "pertanyaan": "Kesetiaan pada Pancasila sebagai ideologi negara merupakan pilar penting bela negara. Dalam konteks pencegahan radikalisme, wujud kesetiaan tersebut ditunjukkan dengan ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menolak segala bentuk kritik konstruktif terhadap kebijakan pemerintah",
+        "B": "Menjadikan nilai-nilai Pancasila sebagai filter dalam menyaring paham asing serta menolak ideologi yang hendak mengganti dasar negara",
+        "C": "Memaksa seluruh negara tetangga menerapkan sistem politik yang sama dengan Indonesia",
+        "D": "Menutup akses masyarakat terhadap seluruh informasi dari luar negeri",
+        "E": "Menghafal teks Pancasila tanpa perlu menerapkannya dalam perilaku sehari-hari"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Kesetiaan pada Pancasila berarti mengamalkan nilainya secara nyata, menjadikannya filter ideologi, dan menolak paham yang bertentangan dengan dasar negara—bukan anti-kritik atau menutup diri dari dunia."
+    },
+    {
+      "id": 19,
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "pertanyaan": "Pembukaan UUD NRI Tahun 1945 alinea keempat memuat tujuan negara Indonesia, salah satunya adalah 'ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial'. Implementasi nyata amanat tersebut dalam kebijakan luar negeri Indonesia adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Bergabung dengan aliansi pakta pertahanan militer negara adidaya",
+        "B": "Menjalankan politik luar negeri bebas aktif dan mengirimkan pasukan penjaga perdamaian PBB (Kontingen Garuda)",
+        "C": "Menutup hubungan diplomatik dengan negara yang berbeda sistem pemerintahan",
+        "D": "Melakukan intervensi militer terhadap konflik domestik negara lain",
+        "E": "Menolak keterlibatan dalam organisasi kerja sama internasional"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Amanat alinea ke-4 Pembukaan UUD 1945 menjadi dasar politik luar negeri Bebas Aktif dan partisipasi aktif Indonesia dalam misi perdamaian PBB (Kontingen Garuda)."
+    },
+    {
+      "id": 20,
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "pertanyaan": "Dalam sistem pemerintahan presidensial menurut UUD NRI Tahun 1945, kedudukan menteri-menteri negara adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Diangkat oleh DPR dan bertanggung jawab kepada DPR",
+        "B": "Diangkat dan diberhentikan oleh Presiden serta bertanggung jawab langsung kepada Presiden",
+        "C": "Dipilih langsung oleh rakyat melalui pemilihan umum serentak",
+        "D": "Diangkat oleh MPR dan hanya dapat diberhentikan oleh Mahkamah Konstitusi",
+        "E": "Bertanggung jawab secara bersamaan kepada Presiden dan Ketua DPR"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pasal 17 ayat (1) & (2) UUD NRI Tahun 1945: Presiden dibantu oleh menteri-menteri negara yang diangkat dan diberhentikan oleh Presiden (hak prerogatif Presiden)."
+    },
+    {
+      "id": 21,
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "pertanyaan": "Ketika musyawarah untuk mufakat dalam pengambilan keputusan bersama di suatu rapat warga tidak berhasil dicapai setelah seluruh pendapat didengarkan secara adil, langkah demokratis yang sesuai dengan nilai Sila Keempat Pancasila adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Ketua rapat langsung memutuskan secara sepihak tanpa meminta persetujuan peserta",
+        "B": "Membubarkan rapat dan menunda keputusan tanpa batas waktu yang jelas",
+        "C": "Melakukan pemungutan suara terbanyak (voting) secara jujur, lalu seluruh pihak menerima dan melaksanakan hasilnya dengan penuh tanggung jawab",
+        "D": "Hanya mengakomodasi pendapat warga yang paling berpengaruh secara ekonomi",
+        "E": "Mengizinkan kelompok yang kalah suara untuk menolak menjalankan hasil rapat"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Dalam demokrasi Pancasila, musyawarah mufakat diutamakan; jika mufakat tidak tercapai, voting dilakukan secara demokratis dan hasilnya wajib diterima serta dilaksanakan bersama dengan iktikad baik."
+    },
+    {
+      "id": 22,
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "pertanyaan": "Pasal 1 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa 'Negara Indonesia adalah negara hukum'. Konsekuensi utama dari prinsip tersebut dalam penyelenggaraan pemerintahan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Kekuasaan tertinggi berada di tangan pejabat eksekutif tanpa batas",
+        "B": "Setiap tindakan pemerintah dan warga negara harus berdasarkan hukum yang berlaku serta menjunjung tinggi persamaan kedudukan di hadapan hukum",
+        "C": "Hukum hanya berlaku bagi masyarakat umum, bukan bagi penyelenggara negara",
+        "D": "Peraturan dapat dibuat secara lisan sesuai kebutuhan mendesak pejabat",
+        "E": "Putusan pengadilan dapat dibatalkan langsung oleh kepala daerah"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Negara hukum (Rechtsstaat) memiliki ciri utama: supremasi hukum, persamaan di hadapan hukum (equality before the law), dan pembatasan kekuasaan melalui aturan hukum."
+    },
+    {
+      "id": 23,
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "pertanyaan": "Prinsip negara kesatuan yang dianut Indonesia sebagaimana tercantum dalam Pasal 18 UUD NRI Tahun 1945 dilaksanakan dengan asas desentralisasi, yang bermakna ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Setiap provinsi memiliki kedaulatan penuh layaknya negara bagian yang dapat memisahkan diri",
+        "B": "Penyerahan sebagian urusan pemerintahan oleh Pemerintah Pusat kepada daerah otonom untuk dikelola sesuai potensi dan kebutuhan daerah dalam kerangka NKRI",
+        "C": "Seluruh urusan daerah dari tingkat desa hingga provinsi ditangani langsung oleh kementerian di Jakarta",
+        "D": "Pemerintah daerah berwenang mencetak mata uang sendiri untuk mempercepat ekonomi lokal",
+        "E": "Peraturan daerah dapat mengesampingkan undang-undang nasional"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Indonesia adalah Negara Kesatuan dengan sistem desentralisasi (otonomi daerah). Daerah mengurus urusan konkuren dalam bingkai NKRI—berbeda dengan negara federal/serikat."
+    },
+    {
+      "id": 24,
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "pertanyaan": "Hubungan antara Pancasila sebagai dasar negara dan Bhinneka Tunggal Ika sebagai semboyan negara dalam menghadapi keberagaman masyarakat Indonesia adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Keduanya berdiri sendiri tanpa keterkaitan dalam kehidupan bernegara",
+        "B": "Bhinneka Tunggal Ika menjiwai semangat persatuan dalam keberagaman yang operasionalnya berlandaskan nilai ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan Pancasila",
+        "C": "Bhinneka Tunggal Ika hanya berlaku pada bidang seni budaya, sedangkan Pancasila hanya di bidang hukum",
+        "D": "Pancasila bertujuan menghapus perbedaan yang diakui oleh Bhinneka Tunggal Ika",
+        "E": "Bhinneka Tunggal Ika menggantikan kedudukan Pancasila saat terjadi konflik sosial"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Empat konsensus kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) saling menguatkan sebagai satu kesatuan landasan berbangsa dan bernegara."
+    },
+    {
+      "id": 25,
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut!\n'Ketersediaan ruang terbuka hijau di kawasan perkotaan berperan vital dalam menurunkan suhu udara mikro, menyerap limpasan air hujan, serta menyediakan ruang interaksi sosial yang sehat bagi warga. Sayangnya, laju alih fungsi lahan menjadi kawasan komersial sering kali menggerus luasan taman kota yang sudah ada. Padahal, keseimbangan ekologis kota sangat menentukan kualitas hidup penduduknya dalam jangka panjang.'\nKalimat utama paragraf tersebut terletak pada ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Kalimat pertama (paragraf deduktif)",
+        "B": "Kalimat kedua (paragraf ineratif)",
+        "C": "Kalimat ketiga (paragraf induktif)",
+        "D": "Kalimat pertama dan ketiga (paragraf campuran)",
+        "E": "Seluruh kalimat secara merata (paragraf deskriptif)"
+      },
+      "kunci": "A",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Kalimat pertama menyampaikan pokok pikiran umum tentang peran vital ruang terbuka hijau di perkotaan. Kalimat ke-2 dan ke-3 adalah kalimat penjelas/kontras yang mempertegas urgensi kalimat pertama → pola Deduktif."
+    },
+    {
+      "id": 26,
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut: 'Berdasarkan hasil rapat koordinasi kemarin menyatakan bahwa jadwal verifikasi berkas diperpanjang hingga hari Jumat.' Kalimat tersebut tidak efektif karena ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menggunakan kata 'verifikasi' yang bukan merupakan kata baku",
+        "B": "Tidak memiliki subjek yang jelas akibat penggunaan preposisi 'Berdasarkan' di awal kalimat sebelum predikat aktif 'menyatakan'",
+        "C": "Penulisan kata 'Jumat' seharusnya ditulis 'Jum'at'",
+        "D": "Mengandung terlalu banyak objek dalam satu klausa",
+        "E": "Tidak mencantumkan jam berakhirnya perpanjangan jadwal"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pola kesalahan klasik soal CPNS! Preposisi 'Berdasarkan...' mengubah frasa di depannya menjadi Keterangan, bukan Subjek, sehingga predikat 'menyatakan' kehilangan subjek. Perbaikan: hapus 'Berdasarkan' → 'Hasil rapat koordinasi kemarin menyatakan bahwa...'"
+    },
+    {
+      "id": 27,
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah di antara kalimat berikut yang seluruh ejaan dan pilihan kata bakunya TEPAT sesuai KBBI dan EYD V?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Tim teknis sedang melakukan standarisasi alat ukur sebelum proyek dimulai.",
+        "B": "Kualitas pelayanan publik harus ditingkatkan secara sistematis dan objektif.",
+        "C": "Setiap peserta wajib menyerahkan foto copy ijazah yang telah dilegalisir.",
+        "D": "Jadual pelaksanaan tes kompetensi dasar akan diumumkan melalui situs resmi.",
+        "E": "Pimpinan memberikan nasehat agar seluruh staf bekerja secara kongkrit."
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Cek kata tidak baku di opsi lain! (A) 'standarisasi' salah → baku: standardisasi; (C) 'foto copy' & 'dilegalisir' salah → baku: fotokopi & dilegalisasi; (D) 'jadual' salah → baku: jadwal; (E) 'nasehat' & 'kongkrit' salah → baku: nasihat & konkret. Hanya opsi B yang 100% baku."
+    },
+    {
+      "id": 28,
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "pertanyaan": "Penggunaan tanda koma (,) yang paling tepat sesuai kaidah EYD V terdapat pada kalimat ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Kepala dinas itu mengatakan, bahwa anggaran perbaikan jalan sudah disetujui.",
+        "B": "Meskipun hujan turun sangat deras, tim survei tetap menyelesaikan pengukuran sesuai target.",
+        "C": "Tim survei tetap menyelesaikan pengukuran sesuai target, meskipun hujan turun sangat deras.",
+        "D": "Saya membeli kertas, tinta printer dan map plastik di toko alat tulis.",
+        "E": "Rapat evaluasi kinerja itu, akan dipimpin langsung oleh sekretaris daerah."
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Aturan koma EYD V: (B) Anak kalimat mendahului induk kalimat ('Meskipun..., tim survei...') WAJIB pakai koma → BENAR! (A) Sebelum 'bahwa' tidak pakai koma; (C) Induk kalimat mendahului anak kalimat tidak perlu koma sebelum 'meskipun'; (D) Perincian ≥3 unsur wajib pakai koma sebelum 'dan'; (E) Antara subjek dan predikat tidak boleh dipisahkan koma."
+    },
+    {
+      "id": 29,
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan gabungan kata dan imbuhan yang seluruhnya BENAR adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "bertanggungjawab, menggaris bawahi, menindaklanjuti",
+        "B": "bertanggung jawab, menggarisbawahi, menindaklanjuti",
+        "C": "bertanggungjawab, menggarisbawahi, menindak lanjuti",
+        "D": "tanggungjawab, di sebar luaskan, menandatangani",
+        "E": "berterimakasih, mengatas namakan, menyebarluaskan"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Kaidah EYD V: (1) Jika gabungan kata hanya mendapat awalan ATAU akhiran saja, ditulis TERPISAH → 'bertanggung jawab', 'berterima kasih'. (2) Jika mendapat awalan DAN akhiran sekaligus (konfiks), ditulis SERANGKAI → 'menggarisbawahi', 'menindaklanjuti', 'menyebarluaskan'. Jadi opsi B tepat."
+    },
+    {
+      "id": 30,
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "pertanyaan": "Cermati kalimat berikut: 'Pemerintah daerah mengimbau warga agar tidak membangun hunian di bantaran sungai guna mencegah risiko banjir bandang saat puncak musim hujan.'\nMakna kata 'bantaran' dalam kalimat tersebut yang paling tepat sesuai KBBI adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Dasar sungai yang paling dalam dan berlumpur",
+        "B": "Jalur tanah di kiri dan kanan sungai antara alur sungai dan tanggul",
+        "C": "Bendungan buatan yang berfungsi menahan arus air sungai",
+        "D": "Titik pertemuan antara dua aliran anak sungai",
+        "E": "Wilayah muara sungai yang berbatasan langsung dengan laut"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Menurut KBBI, 'bantaran' (sungai) adalah jalur tanah di kiri dan kanan sungai (antara alur sungai dan tanggul) yang secara alami menjadi ruang luapan air saat debit meningkat."
+    },
+    {
+      "id": 31,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Silogisme",
+      "pertanyaan": "Semua dokumen keuangan yang diaudit wajib dilampiri kuitansi asli.\nSebagian laporan perjalanan dinas bulan Oktober tidak dilampiri kuitansi asli.\nKesimpulan yang pasti benar berdasarkan kedua premis tersebut adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Semua laporan perjalanan dinas bulan Oktober tidak diaudit",
+        "B": "Sebagian laporan perjalanan dinas bulan Oktober bukan dokumen keuangan yang diaudit",
+        "C": "Sebagian dokumen keuangan yang diaudit tidak memerlukan kuitansi asli",
+        "D": "Semua laporan perjalanan dinas adalah dokumen keuangan yang diaudit",
+        "E": "Tidak ada laporan perjalanan dinas yang melampirkan kuitansi asli"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Gunakan Modus Tollens! Premis 1: Dokumen diaudit (P) → Kuitansi asli (Q). Premis 2: Sebagian laporan Oktober ~Q (tanpa kuitansi asli). Maka pasti benar: Sebagian laporan Oktober ~P (bukan dokumen keuangan yang diaudit)."
+    },
+    {
+      "id": 32,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Silogisme",
+      "pertanyaan": "Jika curah hujan melebihi 100 mm per hari, maka debit sungai meningkat drastis.\nJika debit sungai meningkat drastis, maka pintu air utama dibuka seluruhnya.\nHari ini pintu air utama tidak dibuka seluruhnya.\nKesimpulan yang sah adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Curah hujan hari ini melebihi 100 mm per hari",
+        "B": "Debit sungai meningkat drastis meskipun pintu air ditutup",
+        "C": "Curah hujan hari ini tidak melebihi 100 mm per hari",
+        "D": "Pintu air utama mengalami kerusakan teknis",
+        "E": "Debit sungai selalu rendah pada hari ini"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Silogisme hipotetis: P → Q dan Q → R menghasilkan P → R. Fakta: ~R (pintu air tidak dibuka seluruhnya). Dengan Modus Tollens (~R → ~P), maka ~P: curah hujan hari ini tidak melebihi 100 mm per hari."
+    },
+    {
+      "id": 33,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Silogisme",
+      "pertanyaan": "Semua ASN wajib menjaga netralitas dalam pemilihan umum.\nSemua pegawai yang bekerja di Dinas Pekerjaan Umum adalah ASN.\nRendra bekerja di Dinas Pekerjaan Umum.\nKesimpulan yang paling tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Rendra mungkin tidak wajib menjaga netralitas",
+        "B": "Sebagian pegawai Dinas Pekerjaan Umum seperti Rendra bukan ASN",
+        "C": "Rendra wajib menjaga netralitas dalam pemilihan umum",
+        "D": "Semua yang menjaga netralitas bekerja di Dinas Pekerjaan Umum",
+        "E": "Rendra tidak diperbolehkan menggunakan hak pilihnya dalam pemilu"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Penalaran deduktif langsung (Modus Ponens berantai): Rendra → Pegawai Dinas PU → ASN → Wajib menjaga netralitas. Jangan menambahkan asumsi di luar premis seperti opsi E (ASN tetap punya hak pilih, hanya wajib netral)."
+    },
+    {
+      "id": 34,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Silogisme",
+      "pertanyaan": "Tidak ada peserta yang datang terlambat diperbolehkan memasuki ruang ujian.\nBeberapa pendaftar dari luar kota datang terlambat.\nKesimpulan yang tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Semua pendaftar dari luar kota tidak diperbolehkan memasuki ruang ujian",
+        "B": "Beberapa pendaftar dari luar kota tidak diperbolehkan memasuki ruang ujian",
+        "C": "Semua pendaftar dari dalam kota diperbolehkan memasuki ruang ujian",
+        "D": "Beberapa peserta yang memasuki ruang ujian datang terlambat",
+        "E": "Tidak ada pendaftar dari luar kota yang mengikuti ujian"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Premis 1 (universal negatif): Terlambat → Tidak boleh masuk. Premis 2 (partikular): Beberapa pendaftar luar kota terlambat. Gabungan universal negatif + partikular positif menghasilkan kesimpulan partikular negatif: Beberapa pendaftar luar kota tidak boleh memasuki ruang ujian."
+    },
+    {
+      "id": 35,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Penalaran Induktif",
+      "pertanyaan": "Pengamatan terhadap empat instansi pemerintah yang menerapkan sistem kerja fleksibel (hybrid) menunjukkan: (1) Instansi K yang memiliki target kinerja harian terukur mengalami kenaikan produktivitas 18%; (2) Instansi L yang tidak memiliki indikator capaian jelas mengalami keterlambatan laporan 25%; (3) Instansi M dengan sistem pelaporan progres daring harian mencatat peningkatan ketepatan waktu 22%; (4) Instansi N yang hanya memantau absensi tanpa evaluasi output mengalami penurunan kualitas layanan. Generalisasi yang paling berpeluang benar adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Sistem kerja hybrid selalu menurunkan kualitas pelayanan publik di semua instansi",
+        "B": "Keberhasilan sistem kerja fleksibel sangat bergantung pada kejelasan indikator kinerja dan pemantauan capaian kerja",
+        "C": "Absensi kehadiran fisik merupakan satu-satunya faktor penentu produktivitas pegawai",
+        "D": "Semua instansi wajib menghapus kerja jarak jauh karena pasti terlambat",
+        "E": "Produktivitas pegawai pasti meningkat 20% jika bekerja dari rumah"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Bandingkan instansi yang berhasil (K & M: punya target/indikator terukur) dengan yang gagal (L & N: tanpa indikator output jelas). Generalisasi paling akurat adalah opsi B tanpa klaim ekstrem ('selalu', 'pasti', 'satu-satunya')."
+    },
+    {
+      "id": 36,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Penalaran Induktif",
+      "pertanyaan": "Dalam lima tahun terakhir, sebuah kabupaten mencatat pola berikut: setiap kali anggaran pemeliharaan saluran irigasi dipotong lebih dari 20%, luas panen padi pada musim kemarau berikutnya menyusut 10% hingga 15%; sebaliknya, pada dua tahun ketika normalisasi saluran dilakukan sebelum musim tanam, hasil panen meningkat rata-rata 12%. Perkiraan yang paling berpeluang benar apabila tahun depan pemerintah kabupaten memprioritaskan normalisasi saluran irigasi sebelum musim tanam adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Kabupaten tersebut pasti tidak akan pernah mengalami gagal panen lagi",
+        "B": "Harga beras nasional akan langsung turun separuhnya",
+        "C": "Produksi panen padi pada musim tanam berikutnya berpeluang meningkat dan lebih terjaga saat kemarau",
+        "D": "Petani tidak lagi membutuhkan pupuk maupun benih unggul",
+        "E": "Curah hujan di kabupaten tersebut akan meningkat drastis"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Penalaran induktif merumuskan prediksi yang paling berpeluang benar berdasarkan tren historis. Hindari kepastian mutlak ('pasti tidak pernah') atau dampak di luar konteks data ('curah hujan', 'harga beras nasional')."
+    },
+    {
+      "id": 37,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Penalaran Induktif",
+      "pertanyaan": "Hasil evaluasi di empat puskesmas menemukan bahwa: Puskesmas 1 yang mengirim pengingat jadwal imunisasi lewat pesan singkat mencatat cakupan 94%; Puskesmas 2 yang bekerja sama dengan kader posyandu setempat mencatat cakupan 91%; Puskesmas 3 yang menggabungkan pengingat pesan singkat dan kunjungan kader mencapai 98%; sedangkan Puskesmas 4 yang hanya menempel jadwal di papan pengumuman kantor mencatat cakupan 68%. Prinsip umum yang paling tepat dari data tersebut adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Papan pengumuman kantor sebaiknya dibongkar karena tidak berguna sama sekali",
+        "B": "Komunikasi aktif dan jemput bola kepada masyarakat mendorong partisipasi layanan kesehatan jauh lebih efektif dibanding pendekatan pasif",
+        "C": "Masyarakat tidak mau mengikuti imunisasi jika tidak diberi bantuan uang",
+        "D": "Kader posyandu tidak diperlukan apabila puskesmas sudah mengirim pesan singkat",
+        "E": "Cakupan imunisasi hanya ditentukan oleh jumlah dokter di puskesmas"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Bandingkan Puskesmas 1, 2, 3 (komunikasi aktif/jemput bola: 91%–98%) vs Puskesmas 4 (pasif hanya papan pengumuman: 68%). Benang merahnya adalah efektivitas pendekatan aktif & kolaboratif."
+    },
+    {
+      "id": 38,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Analitis",
+      "pertanyaan": "Gedung kantor pemerintahan berlantai 5 ditempati oleh 5 divisi berbeda (satu divisi per lantai, dari lantai 1 hingga lantai 5) dengan ketentuan:\n(1) Divisi Keuangan berada tepat satu lantai di atas Divisi Umum.\n(2) Divisi IT berada di lantai paling atas (lantai 5).\n(3) Divisi Hukum berada di lantai 1.\n(4) Divisi SDM berada di lantai 4.\nDivisi apakah yang menempati lantai 3?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Divisi Hukum",
+        "B": "Divisi Umum",
+        "C": "Divisi Keuangan",
+        "D": "Divisi SDM",
+        "E": "Divisi IT"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Petakan lantai 1–5: L5 = IT, L4 = SDM, L1 = Hukum. Sisa lantai kosong adalah L2 dan L3. Karena Divisi Keuangan tepat di atas Divisi Umum, maka L2 = Umum dan L3 = Keuangan. Jadi lantai 3 = Divisi Keuangan."
+    },
+    {
+      "id": 39,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Analitis",
+      "pertanyaan": "Enam pemohon layanan (A, B, C, D, E, F) berdiri dalam satu baris antrean dari urutan ke-1 (paling depan) hingga ke-6 (paling belakang):\n(1) C berdiri tepat di depan D.\n(2) A berada di urutan paling depan.\n(3) F berdiri tepat di antara B dan E.\n(4) B berada di urutan paling belakang.\nSiapakah yang berdiri pada urutan ke-3?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "E",
+        "E": "F"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Buat 6 posisi: [1] [2] [3] [4] [5] [6]. Dari (2) & (4): Pos 1 = A, Pos 6 = B. Dari (3) F tepat di antara B(6) dan E, maka Pos 5 = F dan Pos 4 = E. Sisa Pos 2 & 3 diisi C tepat di depan D → Pos 2 = C, Pos 3 = D. Jadi urutan ke-3 = D."
+    },
+    {
+      "id": 40,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Analitis",
+      "pertanyaan": "Dari lima mata kuliah pilihan (Statistika, Geodesi, Hidrologi, Geologi, Pemrograman), seorang mahasiswa harus mengambil tepat 3 mata kuliah dengan syarat:\n(1) Jika mengambil Geodesi, maka harus mengambil Statistika.\n(2) Hidrologi dan Geologi tidak boleh diambil bersamaan.\n(3) Pemrograman wajib diambil.\nManakah kombinasi 3 mata kuliah berikut yang VALID?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Pemrograman, Geodesi, Hidrologi",
+        "B": "Pemrograman, Hidrologi, Geologi",
+        "C": "Statistika, Geodesi, Hidrologi",
+        "D": "Pemrograman, Statistika, Geodesi",
+        "E": "Geodesi, Geologi, Statistika"
+      },
+      "kunci": "D",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Cek tiap syarat! (C) & (E) gugur karena tidak ada Pemrograman (syarat 3). (B) gugur karena Hidrologi + Geologi bersamaan (syarat 2). (A) gugur karena ada Geodesi tanpa Statistika (syarat 1). Hanya (D) Pemrograman, Statistika, Geodesi yang memenuhi semua syarat."
+    },
+    {
+      "id": 41,
+      "kategori": "TIU",
+      "sub_kategori": "Verbal - Analitis",
+      "pertanyaan": "Kecepatan selesainya pengerjaan laporan oleh lima pegawai dicatat sebagai berikut:\n- Lani selesai lebih cepat daripada Mira, tetapi lebih lambat daripada Nanda.\n- Oki selesai lebih lambat daripada Mira.\n- Putra selesai lebih cepat daripada Nanda.\nSiapakah pegawai yang selesai PALING LAMBAT?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Putra",
+        "B": "Nanda",
+        "C": "Lani",
+        "D": "Mira",
+        "E": "Oki"
+      },
+      "kunci": "E",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Urutkan dari paling cepat ke paling lambat: (1) Nanda > Lani > Mira; (2) Mira > Oki; (3) Putra > Nanda. Gabungan: Putra > Nanda > Lani > Mira > Oki. Jadi paling lambat adalah Oki."
+    },
+    {
+      "id": 42,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Berhitung",
+      "pertanyaan": "Hasil dari (5/8 − 0,125) × 36 + 72 : 9 adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "22",
+        "B": "24",
+        "C": "26",
+        "D": "28",
+        "E": "30"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Ingat 0,125 = 1/8! Maka 5/8 − 1/8 = 4/8 = 1/2. Hitung: (1/2 × 36) + (72 : 9) = 18 + 8 = 26."
+    },
+    {
+      "id": 43,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Berhitung",
+      "pertanyaan": "Nilai dari 24% dari 350 dikurangi 3/7 dari 84 adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "42",
+        "B": "46",
+        "C": "48",
+        "D": "52",
+        "E": "54"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: 24% × 350 = (24/100) × 350 = (24 × 7) / 2 = 12 × 7 = 84. Lalu (3/7) × 84 = 3 × 12 = 36. Kurangkan: 84 − 36 = 48."
+    },
+    {
+      "id": 44,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Berhitung",
+      "pertanyaan": "Hasil dari (65² − 35²) / 25 adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "100",
+        "B": "110",
+        "C": "115",
+        "D": "120",
+        "E": "125"
+      },
+      "kunci": "D",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pakai identitas selisih kuadrat a² − b² = (a − b)(a + b). Maka (65 − 35)(65 + 35) / 25 = (30 × 100) / 25 = 30 × 4 = 120."
+    },
+    {
+      "id": 45,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Berhitung",
+      "pertanyaan": "Hasil dari 0,72 : 0,08 + 15 × 0,6 adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "15",
+        "B": "16",
+        "C": "18",
+        "D": "21",
+        "E": "24"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Geser koma dua angka ke kanan: 0,72 : 0,08 = 72 : 8 = 9. Lalu 15 × 0,6 = 9. Jumlahkan: 9 + 9 = 18."
+    },
+    {
+      "id": 46,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Deret Angka",
+      "pertanyaan": "Perhatikan deret angka berikut: 3, 5, 9, 17, 33, ...\nAngka selanjutnya yang tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "49",
+        "B": "57",
+        "C": "63",
+        "D": "65",
+        "E": "67"
+      },
+      "kunci": "D",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Cek selisih antar suku: 5−3 = +2, 9−5 = +4, 17−9 = +8, 33−17 = +16. Polanya selalu dikali 2, sehingga selisih berikutnya +32 → 33 + 32 = 65."
+    },
+    {
+      "id": 47,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Deret Angka",
+      "pertanyaan": "Perhatikan deret angka berikut: 80, 76, 68, 56, 40, ...\nAngka yang tepat untuk melengkapi deret tersebut adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "16",
+        "B": "20",
+        "C": "22",
+        "D": "24",
+        "E": "28"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Cek pengurangan bertingkat: −4, −8, −12, −16. Kelipatan −4, maka selanjutnya −20 → 40 − 20 = 20."
+    },
+    {
+      "id": 48,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Deret Angka",
+      "pertanyaan": "Perhatikan deret angka berikut: 6, 100, 12, 92, 18, 84, 24, ..., ...\nDua angka berikutnya yang tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "76 dan 30",
+        "B": "78 dan 30",
+        "C": "76 dan 28",
+        "D": "30 dan 76",
+        "E": "74 dan 30"
+      },
+      "kunci": "A",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Deret 2 larik berselang-seling! Larik ganjil: 6, 12, 18, 24 → +6 = 30. Larik genap: 100, 92, 84 → −8 = 76. Karena titik pertama adalah posisi genap (ke-8) dan kedua posisi ganjil (ke-9), jawabannya: 76 dan 30."
+    },
+    {
+      "id": 49,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Deret Angka",
+      "pertanyaan": "Perhatikan deret angka berikut: 2, 5, 10, 17, 26, 37, ...\nAngka selanjutnya adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "46",
+        "B": "48",
+        "C": "50",
+        "D": "52",
+        "E": "54"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Cek selisih antar suku: +3, +5, +7, +9, +11 (deret bilangan ganjil). Maka berikutnya +13 → 37 + 13 = 50. (Atau pola n² + 1: 7² + 1 = 50)."
+    },
+    {
+      "id": 50,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui X = 4/5 + 0,35 dan Y = 120% − 1/10. Hubungan yang benar antara X dan Y adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "X > Y",
+        "B": "X < Y",
+        "C": "X = Y",
+        "D": "X = 2Y",
+        "E": "Hubungan X dan Y tidak dapat ditentukan"
+      },
+      "kunci": "A",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Ubah semua ke desimal! X = 0,80 + 0,35 = 1,15. Y = 1,20 − 0,10 = 1,10. Karena 1,15 > 1,10, maka X > Y."
+    },
+    {
+      "id": 51,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Perbandingan Kuantitatif",
+      "pertanyaan": "Jika diketahui a < −1, manakah hubungan yang pasti benar antara P = a² + 1 dan Q = a³ + 1?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "P > Q",
+        "B": "P < Q",
+        "C": "P = Q",
+        "D": "P + Q = 0",
+        "E": "Hubungan P dan Q tidak dapat ditentukan"
+      },
+      "kunci": "A",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Uji dengan nilai sampel yang memenuhi a < −1, misalnya a = −2! P = (−2)² + 1 = 5 (selalu positif > 2). Q = (−2)³ + 1 = −7 (selalu negatif < 0). Maka pasti P > Q."
+    },
+    {
+      "id": 52,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Perbandingan Kuantitatif",
+      "pertanyaan": "Perbandingan tabungan Budi dan Citra adalah 3 : 5. Jika selisih tabungan mereka adalah Rp120.000, X adalah jumlah tabungan keduanya, dan Y = Rp500.000, maka hubungan antara X dan Y adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "X > Y",
+        "B": "X < Y",
+        "C": "X = Y",
+        "D": "X = 2Y",
+        "E": "Hubungan X dan Y tidak dapat ditentukan"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Selisih rasio = 5 − 3 = 2 bagian = Rp120.000 → 1 bagian = Rp60.000. Jumlah tabungan keduanya = (3 + 5) bagian = 8 × Rp60.000 = Rp480.000. Karena X = Rp480.000 dan Y = Rp500.000, maka X < Y."
+    },
+    {
+      "id": 53,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Soal Cerita",
+      "pertanyaan": "Persediaan logistik makanan untuk sebuah tim survei beranggotakan 20 orang diperkirakan cukup untuk 18 hari. Sebelum berangkat, jumlah anggota tim ditambah 4 orang sehingga menjadi 24 orang. Berapa hari persediaan logistik tersebut akan cukup?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "12 hari",
+        "B": "14 hari",
+        "C": "15 hari",
+        "D": "16 hari",
+        "E": "21 hari"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Ini perbandingan BERBALIK NILAI (makin banyak orang, makin cepat habis). Rumus: Orang₁ × Hari₁ = Orang₂ × Hari₂ → 20 × 18 = 24 × t → 360 = 24t → t = 360 / 24 = 15 hari."
+    },
+    {
+      "id": 54,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Soal Cerita",
+      "pertanyaan": "Jarak antara Kota X dan Kota Y adalah 280 km. Pada pukul 08.00, Mobil A berangkat dari Kota X menuju Kota Y dengan kecepatan 65 km/jam. Pada waktu yang sama, Mobil B berangkat dari Kota Y menuju Kota X melalui jalur yang sama dengan kecepatan 75 km/jam. Pada pukul berapakah kedua mobil tersebut berpapasan?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "09.30",
+        "B": "10.00",
+        "C": "10.15",
+        "D": "10.30",
+        "E": "11.00"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Rumus waktu berpapasan (berangkat bersamaan) = Jarak total / (v₁ + v₂) = 280 / (65 + 75) = 280 / 140 = 2 jam. Jadi berpapasan pukul 08.00 + 2 jam = 10.00."
+    },
+    {
+      "id": 55,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Soal Cerita",
+      "pertanyaan": "Seorang pedagang membeli satu paket perlengkapan kantor seharga Rp250.000. Jika ia menginginkan keuntungan sebesar 16% dari harga beli, berapakah harga jual paket tersebut?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Rp280.000",
+        "B": "Rp285.000",
+        "C": "Rp290.000",
+        "D": "Rp295.000",
+        "E": "Rp300.000"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Untung = 16% × Rp250.000 = (16/100) × 250.000 = 16 × 2.500 = Rp40.000. Harga jual = Rp250.000 + Rp40.000 = Rp290.000."
+    },
+    {
+      "id": 56,
+      "kategori": "TIU",
+      "sub_kategori": "Numerik - Soal Cerita",
+      "pertanyaan": "Jumlah usia seorang ayah dan anaknya saat ini adalah 56 tahun. Empat tahun yang lalu, usia ayah sama dengan 3 kali usia anaknya. Berapakah usia anak tersebut saat ini?",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "14 tahun",
+        "B": "15 tahun",
+        "C": "16 tahun",
+        "D": "18 tahun",
+        "E": "20 tahun"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Misalkan A = usia ayah, B = usia anak. (1) A + B = 56. (2) 4 tahun lalu: A − 4 = 3(B − 4) → A = 3B − 8. Substitusi ke (1): (3B − 8) + B = 56 → 4B = 64 → B = 16 tahun."
+    },
+    {
+      "id": 57,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Serial",
+      "pertanyaan": "Perhatikan arah jarum dan warna persegi pusat pada deret gambar di bawah ini. Manakah gambar kelima yang paling tepat untuk menggantikan tanda tanya (?)?",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 282\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"22\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Deret Gambar:</text><rect x=\"15\" y=\"32\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"60\" cy=\"77\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(60,77) rotate(0)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"54\" y=\"71\" width=\"12\" height=\"12\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"120\" y=\"32\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"165\" cy=\"77\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(165,77) rotate(-45)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"159\" y=\"71\" width=\"12\" height=\"12\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"225\" y=\"32\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"270\" cy=\"77\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(270,77) rotate(-90)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"264\" y=\"71\" width=\"12\" height=\"12\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"330\" y=\"32\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"375\" cy=\"77\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(375,77) rotate(-135)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"369\" y=\"71\" width=\"12\" height=\"12\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"435\" y=\"32\" width=\"90\" height=\"90\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\" rx=\"6\"/><text x=\"480\" y=\"84\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"15\" y=\"152\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"15\" y=\"162\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"60\" cy=\"207\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(60,207) rotate(-180)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"54\" y=\"201\" width=\"12\" height=\"12\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"60\" y=\"270\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"120\" y=\"162\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"165\" cy=\"207\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(165,207) rotate(-180)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"159\" y=\"201\" width=\"12\" height=\"12\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"165\" y=\"270\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"225\" y=\"162\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"270\" cy=\"207\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(270,207) rotate(135)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"264\" y=\"201\" width=\"12\" height=\"12\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"270\" y=\"270\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"330\" y=\"162\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"375\" cy=\"207\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(375,207) rotate(90)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"369\" y=\"201\" width=\"12\" height=\"12\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"375\" y=\"270\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"435\" y=\"162\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"480\" cy=\"207\" r=\"32\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><g transform=\"translate(480,207) rotate(-135)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-28\" r=\"4.5\" fill=\"#2563eb\"/></g><rect x=\"474\" y=\"201\" width=\"12\" height=\"12\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"480\" y=\"270\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pecah dua pola: (1) Jarum berputar 45° BERLAWANAN arah jarum jam tiap langkah: Atas (0°) → Kiri-Atas (−45°) → Kiri (−90°) → Kiri-Bawah (−135°) → berikutnya BAWAH (−180°). (2) Persegi pusat bergantian Hitam-Putih-Hitam-Putih → langkah ke-5 Hitam. Jadi jarum ke Bawah dengan pusat Hitam (Gambar B)."
+    },
+    {
+      "id": 58,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Serial",
+      "pertanyaan": "Amati pola pergeseran kolom biru dan pergerakan titik hitam di dalam kisi 3×3 berikut. Gambar manakah yang tepat untuk melanjutkan deret?",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 274\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"22\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Deret Gambar:</text><rect x=\"15\" y=\"32\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"43\" y1=\"32\" x2=\"43\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"60\" x2=\"99\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"71\" y1=\"32\" x2=\"71\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"88\" x2=\"99\" y2=\"88\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"17\" y=\"34\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"29.0\" cy=\"46.0\" r=\"8\" fill=\"#0f172a\"/><rect x=\"115\" y=\"32\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"143\" y1=\"32\" x2=\"143\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"115\" y1=\"60\" x2=\"199\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"171\" y1=\"32\" x2=\"171\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"115\" y1=\"88\" x2=\"199\" y2=\"88\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"145\" y=\"34\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"157.0\" cy=\"74.0\" r=\"8\" fill=\"#0f172a\"/><rect x=\"215\" y=\"32\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"243\" y1=\"32\" x2=\"243\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"215\" y1=\"60\" x2=\"299\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"271\" y1=\"32\" x2=\"271\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"215\" y1=\"88\" x2=\"299\" y2=\"88\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"273\" y=\"34\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"285.0\" cy=\"102.0\" r=\"8\" fill=\"#0f172a\"/><rect x=\"315\" y=\"32\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"343\" y1=\"32\" x2=\"343\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"315\" y1=\"60\" x2=\"399\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"371\" y1=\"32\" x2=\"371\" y2=\"116\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"315\" y1=\"88\" x2=\"399\" y2=\"88\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"345\" y=\"34\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"357.0\" cy=\"46.0\" r=\"8\" fill=\"#0f172a\"/><rect x=\"415\" y=\"32\" width=\"84\" height=\"84\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><text x=\"457\" y=\"82\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"15\" y=\"148\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"15\" y=\"158\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"43\" y1=\"158\" x2=\"43\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"186\" x2=\"99\" y2=\"186\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"71\" y1=\"158\" x2=\"71\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"214\" x2=\"99\" y2=\"214\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"17\" y=\"160\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"29.0\" cy=\"172.0\" r=\"8\" fill=\"#0f172a\"/><text x=\"57\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"115\" y=\"158\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"143\" y1=\"158\" x2=\"143\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"115\" y1=\"186\" x2=\"199\" y2=\"186\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"171\" y1=\"158\" x2=\"171\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"115\" y1=\"214\" x2=\"199\" y2=\"214\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"173\" y=\"160\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"185.0\" cy=\"200.0\" r=\"8\" fill=\"#0f172a\"/><text x=\"157\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"215\" y=\"158\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"243\" y1=\"158\" x2=\"243\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"215\" y1=\"186\" x2=\"299\" y2=\"186\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"271\" y1=\"158\" x2=\"271\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"215\" y1=\"214\" x2=\"299\" y2=\"214\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"245\" y=\"160\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"257.0\" cy=\"200.0\" r=\"8\" fill=\"#0f172a\"/><text x=\"257\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"315\" y=\"158\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"343\" y1=\"158\" x2=\"343\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"315\" y1=\"186\" x2=\"399\" y2=\"186\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"371\" y1=\"158\" x2=\"371\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"315\" y1=\"214\" x2=\"399\" y2=\"214\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"317\" y=\"160\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"329.0\" cy=\"200.0\" r=\"8\" fill=\"#0f172a\"/><text x=\"357\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"415\" y=\"158\" width=\"84\" height=\"84\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"443\" y1=\"158\" x2=\"443\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"415\" y1=\"186\" x2=\"499\" y2=\"186\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"471\" y1=\"158\" x2=\"471\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"415\" y1=\"214\" x2=\"499\" y2=\"214\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"417\" y=\"160\" width=\"24\" height=\"80\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"429.0\" cy=\"228.0\" r=\"8\" fill=\"#0f172a\"/><text x=\"457\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "D",
+      "bobot": null,
+      "hint": "Cara penyelesaian: (1) Kolom biru memantul bolak-balik: Kiri (1) → Tengah (2) → Kanan (3) → Tengah (2) → berikutnya kembali ke Kiri (1). (2) Titik hitam selalu berada di dalam kolom biru dan bergeser 1 baris ke bawah secara berulang: Baris 1 → Baris 2 → Baris 3 → Baris 1 → berikutnya Baris 2. Jadi Kolom Kiri, Baris Tengah (Gambar D)."
+    },
+    {
+      "id": 59,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Serial",
+      "pertanyaan": "Perhatikan rotasi segitiga biru dan perubahan jumlah batang hitam pada deret gambar berikut. Pilihlah gambar selanjutnya yang paling sesuai.",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 274\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"22\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Deret Gambar:</text><rect x=\"15\" y=\"32\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(57,58) rotate(0)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"52.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"115\" y=\"32\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(157,58) rotate(90)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"145.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"159.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"215\" y=\"32\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(257,58) rotate(180)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"238.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"252.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"266.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"315\" y=\"32\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(357,58) rotate(270)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"331.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"345.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"359.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"373.0\" y=\"84\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"415\" y=\"32\" width=\"84\" height=\"84\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\" rx=\"6\"/><text x=\"457\" y=\"82\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"15\" y=\"148\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"15\" y=\"158\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(57,184) rotate(0)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"24.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"38.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"52.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"66.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"80.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><text x=\"57\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"115\" y=\"158\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(157,184) rotate(90)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"124.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"138.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"152.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"166.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"180.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><text x=\"157\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"215\" y=\"158\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(257,184) rotate(0)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"231.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"245.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"259.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"273.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><text x=\"257\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"315\" y=\"158\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(357,184) rotate(180)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"324.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"338.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"352.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"366.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"380.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><text x=\"357\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"415\" y=\"158\" width=\"84\" height=\"84\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(457,184) rotate(0)\"><polygon points=\"0,-13 -11,10 11,10\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><rect x=\"438.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"452.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><rect x=\"466.0\" y=\"210\" width=\"10\" height=\"22\" fill=\"#0f172a\" rx=\"1.5\"/><text x=\"457\" y=\"260\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "A",
+      "bobot": null,
+      "hint": "Cara penyelesaian: (1) Segitiga biru berputar 90° searah jarum jam: Atas → Kanan → Bawah → Kiri → kembali ke ATAS. (2) Jumlah batang vertikal hitam bertambah +1 setiap langkah: 1, 2, 3, 4 → berikutnya 5 batang. Jadi Segitiga Atas + 5 batang (Gambar A)."
+    },
+    {
+      "id": 60,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Analogi",
+      "pertanyaan": "Amati transformasi pada pasangan gambar pertama, lalu terapkan aturan yang sama pada gambar ketiga untuk menentukan gambar keempat (?).",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 276\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"22\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Analogi Gambar:</text><rect x=\"15\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(58,75) rotate(0)\"><polygon points=\"0,-26 -24,20 24,20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\"/></g><text x=\"115\" y=\"82\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#334155\">→</text><rect x=\"130\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(173,75) rotate(180)\"><polygon points=\"0,-26 -24,20 24,20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"4\" r=\"6\" fill=\"#2563eb\"/></g><text x=\"242\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#2563eb\">::</text><rect x=\"268\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(311,75) rotate(0)\"><polygon points=\"-24,-10 4,-10 4,-22 26,0 4,22 4,10 -24,10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\"/></g><text x=\"368\" y=\"82\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#334155\">→</text><rect x=\"383\" y=\"32\" width=\"86\" height=\"86\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\" rx=\"6\"/><text x=\"426\" y=\"84\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"15\" y=\"148\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"15\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(58,201) rotate(180)\"><polygon points=\"-24,-10 4,-10 4,-22 26,0 4,22 4,10 -24,10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\"/></g><text x=\"58\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"115\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(158,201) rotate(0)\"><polygon points=\"-24,-10 4,-10 4,-22 26,0 4,22 4,10 -24,10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"-2\" cy=\"0\" r=\"6\" fill=\"#2563eb\"/></g><text x=\"158\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"215\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(258,201) rotate(180)\"><polygon points=\"-24,-10 4,-10 4,-22 26,0 4,22 4,10 -24,10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"-2\" cy=\"0\" r=\"6\" fill=\"#2563eb\"/></g><text x=\"258\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"315\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(358,201) rotate(90)\"><polygon points=\"-24,-10 4,-10 4,-22 26,0 4,22 4,10 -24,10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"-2\" cy=\"0\" r=\"6\" fill=\"#2563eb\"/></g><text x=\"358\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"415\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(458,201) rotate(-90)\"><polygon points=\"-24,-10 4,-10 4,-22 26,0 4,22 4,10 -24,10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"-2\" cy=\"0\" r=\"6\" fill=\"#2563eb\"/></g><text x=\"458\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pasangan pertama: segitiga menghadap atas diputar 180° (menghadap bawah) dan ditambahkan 1 titik biru di tengahnya. Terapkan ke panah menghadap kanan → diputar 180° (menghadap kiri) dan ditambahkan 1 titik biru di tengah (Gambar C)."
+    },
+    {
+      "id": 61,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Analogi",
+      "pertanyaan": "Perhatikan hubungan perubahan pada pasangan gambar pertama. Gambar manakah yang tepat untuk melengkapi pasangan kedua?",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 276\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"22\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Analogi Gambar:</text><rect x=\"15\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><rect x=\"30\" y=\"47\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><circle cx=\"58\" cy=\"75\" r=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"115\" y=\"82\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#334155\">→</text><rect x=\"130\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"155\" cy=\"75\" r=\"14\" fill=\"#0f172a\"/><circle cx=\"191\" cy=\"75\" r=\"14\" fill=\"#0f172a\"/><text x=\"242\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#2563eb\">::</text><rect x=\"268\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"311\" cy=\"75\" r=\"28\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><polygon points=\"311,61 325,75 311,89 297,75\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"368\" y=\"82\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#334155\">→</text><rect x=\"383\" y=\"32\" width=\"86\" height=\"86\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\" rx=\"6\"/><text x=\"426\" y=\"84\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"15\" y=\"148\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"15\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><polygon points=\"40,187 54,201 40,215 26,201\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"76,187 90,201 76,215 62,201\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"58\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"115\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"158\" cy=\"201\" r=\"28\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"146,191 156,201 146,211 136,201\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"170,191 180,201 170,211 160,201\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"158\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"215\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><circle cx=\"240\" cy=\"201\" r=\"14\" fill=\"#0f172a\"/><circle cx=\"276\" cy=\"201\" r=\"14\" fill=\"#0f172a\"/><text x=\"258\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"315\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><polygon points=\"340,187 354,201 340,215 326,201\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"376,187 390,201 376,215 362,201\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"358\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"415\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><polygon points=\"458,181 478,201 458,221 438,201\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"458\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "D",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pada pasangan pertama, bingkai luar (persegi) dihilangkan, sedangkan bangun di dalamnya (lingkaran putih) digandakan menjadi 2 buah dan diubah warnanya menjadi hitam. Terapkan ke lingkaran luar + belah ketupat putih di dalam → bingkai lingkaran hilang, belah ketupat menjadi 2 buah berwarna hitam (Gambar D)."
+    },
+    {
+      "id": 62,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Analogi",
+      "pertanyaan": "Tentukan gambar yang memiliki hubungan analogi yang sama dengan pasangan gambar pertama di bawah ini.",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 276\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"22\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Analogi Gambar:</text><rect x=\"15\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(58,75) rotate(0)\"><line x1=\"0\" y1=\"-22\" x2=\"0\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"0\" cy=\"-22\" r=\"8\" fill=\"#0f172a\"/><rect x=\"-7\" y=\"15\" width=\"14\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/></g><text x=\"115\" y=\"82\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#334155\">→</text><rect x=\"130\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(173,75) rotate(90)\"><line x1=\"0\" y1=\"-22\" x2=\"0\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"0\" cy=\"-22\" r=\"8\" fill=\"#0f172a\"/><rect x=\"-7\" y=\"15\" width=\"14\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/></g><text x=\"242\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#2563eb\">::</text><rect x=\"268\" y=\"32\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(311,75) rotate(0)\"><line x1=\"0\" y1=\"-22\" x2=\"0\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-31 -9,-15 9,-15\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"0,14 9,23 0,32 -9,23\" fill=\"#0f172a\"/></g><text x=\"368\" y=\"82\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#334155\">→</text><rect x=\"383\" y=\"32\" width=\"86\" height=\"86\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,4\" rx=\"6\"/><text x=\"426\" y=\"84\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"15\" y=\"148\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"15\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(58,201) rotate(-90)\"><line x1=\"0\" y1=\"-22\" x2=\"0\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-31 -9,-15 9,-15\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"0,14 9,23 0,32 -9,23\" fill=\"#0f172a\"/></g><text x=\"58\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"115\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(158,201) rotate(90)\"><line x1=\"0\" y1=\"-22\" x2=\"0\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-31 -9,-15 9,-15\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"0,14 9,23 0,32 -9,23\" fill=\"#0f172a\"/></g><text x=\"158\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"215\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(258,201) rotate(180)\"><line x1=\"0\" y1=\"-22\" x2=\"0\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-31 -9,-15 9,-15\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"0,14 9,23 0,32 -9,23\" fill=\"#0f172a\"/></g><text x=\"258\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"315\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(358,201) rotate(45)\"><line x1=\"0\" y1=\"-22\" x2=\"0\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-31 -9,-15 9,-15\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"0,14 9,23 0,32 -9,23\" fill=\"#0f172a\"/></g><text x=\"358\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"415\" y=\"158\" width=\"86\" height=\"86\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\" rx=\"6\"/><g transform=\"translate(458,201) rotate(0)\"><line x1=\"0\" y1=\"-22\" x2=\"0\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-31 -9,-15 9,-15\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"0,14 9,23 0,32 -9,23\" fill=\"#0f172a\"/></g><text x=\"458\" y=\"262\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "B",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pasangan pertama diputar 90° searah jarum jam (bagian atas berpindah ke kanan, bagian bawah berpindah ke kiri). Terapkan ke gambar ketiga: segitiga biru (atas) berpindah ke kanan (ujung mengarah ke kanan), belah ketupat hitam (bawah) berpindah ke kiri → Gambar B."
+    },
+    {
+      "id": 63,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Penalaran Matriks",
+      "pertanyaan": "Perhatikan operasi antar kotak dari Kolom 1 dan Kolom 2 untuk menghasilkan Kolom 3 pada setiap baris matriks 3×3 berikut. Gambar manakah yang tepat mengisi tanda tanya (?)?",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 505 232\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"20\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Matriks 3×3:</text><rect x=\"15\" y=\"28\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"47.0\" y1=\"28\" x2=\"47.0\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"60.0\" x2=\"79\" y2=\"60.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"18.0\" y=\"31.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"50.0\" y=\"31.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"79\" y=\"28\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"111.0\" y1=\"28\" x2=\"111.0\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"79\" y1=\"60.0\" x2=\"143\" y2=\"60.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"114.0\" y=\"63.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"114.0\" y=\"31.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"143\" y=\"28\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"175.0\" y1=\"28\" x2=\"175.0\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"143\" y1=\"60.0\" x2=\"207\" y2=\"60.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"146.0\" y=\"31.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"178.0\" y=\"63.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"15\" y=\"92\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"47.0\" y1=\"92\" x2=\"47.0\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"124.0\" x2=\"79\" y2=\"124.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"18.0\" y=\"95.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"50.0\" y=\"127.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"18.0\" y=\"127.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"79\" y=\"92\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"111.0\" y1=\"92\" x2=\"111.0\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"79\" y1=\"124.0\" x2=\"143\" y2=\"124.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"82.0\" y=\"95.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"114.0\" y=\"95.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"143\" y=\"92\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"175.0\" y1=\"92\" x2=\"175.0\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"143\" y1=\"124.0\" x2=\"207\" y2=\"124.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"146.0\" y=\"127.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"178.0\" y=\"127.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"178.0\" y=\"95.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"15\" y=\"156\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"47.0\" y1=\"156\" x2=\"47.0\" y2=\"220\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"15\" y1=\"188.0\" x2=\"79\" y2=\"188.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"18.0\" y=\"191.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"50.0\" y=\"159.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"79\" y=\"156\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"111.0\" y1=\"156\" x2=\"111.0\" y2=\"220\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"79\" y1=\"188.0\" x2=\"143\" y2=\"188.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"82.0\" y=\"159.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"114.0\" y=\"191.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"114.0\" y=\"159.0\" width=\"26.0\" height=\"26.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"143\" y=\"156\" width=\"64\" height=\"64\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"175.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"235\" y=\"20\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"235\" y=\"28\" width=\"68\" height=\"68\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"269.0\" y1=\"28\" x2=\"269.0\" y2=\"96\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"235\" y1=\"62.0\" x2=\"303\" y2=\"62.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"65.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"238.0\" y=\"31.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"272.0\" y=\"65.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"272.0\" y=\"31.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><text x=\"269\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"320\" y=\"28\" width=\"68\" height=\"68\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"354.0\" y1=\"28\" x2=\"354.0\" y2=\"96\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"320\" y1=\"62.0\" x2=\"388\" y2=\"62.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"357.0\" y=\"31.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><text x=\"354\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"405\" y=\"28\" width=\"68\" height=\"68\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"439.0\" y1=\"28\" x2=\"439.0\" y2=\"96\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"405\" y1=\"62.0\" x2=\"473\" y2=\"62.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"408.0\" y=\"31.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"442.0\" y=\"65.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"408.0\" y=\"65.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><text x=\"439\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"235\" y=\"123\" width=\"68\" height=\"68\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"269.0\" y1=\"123\" x2=\"269.0\" y2=\"191\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"235\" y1=\"157.0\" x2=\"303\" y2=\"157.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"126.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"272.0\" y=\"160.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"272.0\" y=\"126.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><text x=\"269\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"320\" y=\"123\" width=\"68\" height=\"68\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"354.0\" y1=\"123\" x2=\"354.0\" y2=\"191\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"320\" y1=\"157.0\" x2=\"388\" y2=\"157.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><rect x=\"323.0\" y=\"126.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><rect x=\"357.0\" y=\"160.0\" width=\"28.0\" height=\"28.0\" fill=\"#2563eb\" rx=\"2\"/><text x=\"354\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "C",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Pola operasi tiap baris adalah XOR (kotak biru yang posisinya SAMA di Kolom 1 & 2 akan saling menghilangkan, sedangkan yang berbeda tetap muncul di Kolom 3). Baris 3: Kolom 1 = {Kanan-Atas, Kiri-Bawah}, Kolom 2 = {Kiri-Atas, Kanan-Atas, Kanan-Bawah}. Kanan-Atas sama sehingga hilang → tersisa {Kiri-Atas, Kiri-Bawah, Kanan-Bawah} = Gambar C."
+    },
+    {
+      "id": 64,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Penalaran Matriks",
+      "pertanyaan": "Amati pola bentuk luar dan simbol di bagian dalam pada matriks 3×3 berikut. Pilihlah gambar yang tepat untuk mengisi kotak kanan bawah.",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 505 232\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"20\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Matriks 3×3:</text><rect x=\"15\" y=\"28\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"47.0\" cy=\"60.0\" r=\"22\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"38.0\" y1=\"60.0\" x2=\"56.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"47.0\" y1=\"51.0\" x2=\"47.0\" y2=\"69.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"79\" y=\"28\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><rect x=\"90.0\" y=\"39.0\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"101.0\" y1=\"60.0\" x2=\"121.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><rect x=\"143\" y=\"28\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><polygon points=\"175.0,37.0 198.0,60.0 175.0,83.0 152.0,60.0\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"167.0\" y1=\"52.0\" x2=\"183.0\" y2=\"68.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"183.0\" y1=\"52.0\" x2=\"167.0\" y2=\"68.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"15\" y=\"92\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><polygon points=\"47.0,101.0 70.0,124.0 47.0,147.0 24.0,124.0\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"37.0\" y1=\"124.0\" x2=\"57.0\" y2=\"124.0\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><rect x=\"79\" y=\"92\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"111.0\" cy=\"124.0\" r=\"22\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"103.0\" y1=\"116.0\" x2=\"119.0\" y2=\"132.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"119.0\" y1=\"116.0\" x2=\"103.0\" y2=\"132.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"143\" y=\"92\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><rect x=\"154.0\" y=\"103.0\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"166.0\" y1=\"124.0\" x2=\"184.0\" y2=\"124.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"175.0\" y1=\"115.0\" x2=\"175.0\" y2=\"133.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"15\" y=\"156\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"167.0\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"39.0\" y1=\"180.0\" x2=\"55.0\" y2=\"196.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"55.0\" y1=\"180.0\" x2=\"39.0\" y2=\"196.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"79\" y=\"156\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><polygon points=\"111.0,165.0 134.0,188.0 111.0,211.0 88.0,188.0\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"102.0\" y1=\"188.0\" x2=\"120.0\" y2=\"188.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"111.0\" y1=\"179.0\" x2=\"111.0\" y2=\"197.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"143\" y=\"156\" width=\"64\" height=\"64\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"175.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"235\" y=\"20\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"235\" y=\"28\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"269.0\" cy=\"62.0\" r=\"22\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"260.0\" y1=\"62.0\" x2=\"278.0\" y2=\"62.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"269.0\" y1=\"53.0\" x2=\"269.0\" y2=\"71.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"269\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"320\" y=\"28\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><rect x=\"333.0\" y=\"41.0\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"344.0\" y1=\"62.0\" x2=\"364.0\" y2=\"62.0\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><text x=\"354\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"405\" y=\"28\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"439.0\" cy=\"62.0\" r=\"22\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"431.0\" y1=\"54.0\" x2=\"447.0\" y2=\"70.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"447.0\" y1=\"54.0\" x2=\"431.0\" y2=\"70.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"439\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"235\" y=\"123\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><polygon points=\"269.0,134.0 292.0,157.0 269.0,180.0 246.0,157.0\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"259.0\" y1=\"157.0\" x2=\"279.0\" y2=\"157.0\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><text x=\"269\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"320\" y=\"123\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"354.0\" cy=\"157.0\" r=\"22\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"344.0\" y1=\"157.0\" x2=\"364.0\" y2=\"157.0\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><text x=\"354\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "E",
+      "bobot": null,
+      "hint": "Cara penyelesaian: Setiap baris dan kolom memuat 3 bentuk luar lengkap (Lingkaran, Persegi, Belah Ketupat) dan 3 simbol dalam lengkap (+, −, ×). Pada baris ke-3 sudah ada Persegi (×) dan Belah Ketupat (+), sehingga yang kurang adalah Lingkaran (−) = Gambar E."
+    },
+    {
+      "id": 65,
+      "kategori": "TIU",
+      "sub_kategori": "Figural - Penalaran Matriks",
+      "pertanyaan": "Tentukan pola rotasi panah dan jumlah titik biru pada matriks 3×3 di bawah ini untuk menemukan gambar pengganti tanda tanya (?).",
+      "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 505 232\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;max-width:560px;max-height:38vh;height:auto;display:block;margin:0 auto;\" class=\"bg-white border border-slate-200 rounded-lg\"><text x=\"15\" y=\"20\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Matriks 3×3:</text><rect x=\"15\" y=\"28\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(47.0,56.0) rotate(0)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"47.0\" cy=\"82\" r=\"3\" fill=\"#2563eb\"/><rect x=\"79\" y=\"28\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(111.0,56.0) rotate(90)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"111.0\" cy=\"82\" r=\"3\" fill=\"#2563eb\"/><rect x=\"143\" y=\"28\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(175.0,56.0) rotate(180)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"175.0\" cy=\"82\" r=\"3\" fill=\"#2563eb\"/><rect x=\"15\" y=\"92\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(47.0,120.0) rotate(90)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"41.0\" cy=\"146\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"53.0\" cy=\"146\" r=\"3\" fill=\"#2563eb\"/><rect x=\"79\" y=\"92\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(111.0,120.0) rotate(180)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"105.0\" cy=\"146\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"117.0\" cy=\"146\" r=\"3\" fill=\"#2563eb\"/><rect x=\"143\" y=\"92\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(175.0,120.0) rotate(270)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"169.0\" cy=\"146\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"181.0\" cy=\"146\" r=\"3\" fill=\"#2563eb\"/><rect x=\"15\" y=\"156\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(47.0,184.0) rotate(180)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"35.0\" cy=\"210\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"47.0\" cy=\"210\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"59.0\" cy=\"210\" r=\"3\" fill=\"#2563eb\"/><rect x=\"79\" y=\"156\" width=\"64\" height=\"64\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(111.0,184.0) rotate(270)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"99.0\" cy=\"210\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"111.0\" cy=\"210\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"123.0\" cy=\"210\" r=\"3\" fill=\"#2563eb\"/><rect x=\"143\" y=\"156\" width=\"64\" height=\"64\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"175.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"bold\" fill=\"#2563eb\">?</text><text x=\"235\" y=\"20\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">Pilihan Jawaban:</text><rect x=\"235\" y=\"28\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(269.0,58.0) rotate(0)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"257.0\" cy=\"86\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"269.0\" cy=\"86\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"281.0\" cy=\"86\" r=\"3\" fill=\"#2563eb\"/><text x=\"269\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">A</text><rect x=\"320\" y=\"28\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(354.0,58.0) rotate(0)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"348.0\" cy=\"86\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"360.0\" cy=\"86\" r=\"3\" fill=\"#2563eb\"/><text x=\"354\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">B</text><rect x=\"405\" y=\"28\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(439.0,58.0) rotate(90)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"427.0\" cy=\"86\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"439.0\" cy=\"86\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"451.0\" cy=\"86\" r=\"3\" fill=\"#2563eb\"/><text x=\"439\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">C</text><rect x=\"235\" y=\"123\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(269.0,153.0) rotate(180)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"257.0\" cy=\"181\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"269.0\" cy=\"181\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"281.0\" cy=\"181\" r=\"3\" fill=\"#2563eb\"/><text x=\"269\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">D</text><rect x=\"320\" y=\"123\" width=\"68\" height=\"68\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.8\"/><g transform=\"translate(354.0,153.0) rotate(270)\"><line x1=\"0\" y1=\"14\" x2=\"0\" y2=\"-14\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"0,-19 -6,-9 6,-9\" fill=\"#0f172a\"/></g><circle cx=\"342.0\" cy=\"181\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"354.0\" cy=\"181\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"366.0\" cy=\"181\" r=\"3\" fill=\"#2563eb\"/><text x=\"354\" y=\"208\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e293b\">E</text></svg>",
+      "opsi": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "kunci": "A",
+      "bobot": null,
+      "hint": "Cara penyelesaian: (1) Dari kiri ke kanan, panah berputar 90° searah jarum jam: pada baris ke-3, Bawah → Kiri → berikutnya ATAS. (2) Jumlah titik biru konsisten per baris: Baris 1 = 1 titik, Baris 2 = 2 titik, Baris 3 = 3 titik. Jadi Panah Atas + 3 titik biru (Gambar A)."
+    },
+    {
+      "id": 66,
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "pertanyaan": "Saat listrik di kantor pelayanan padam mendadak dan genset membutuhkan waktu 15 menit untuk menyala, puluhan warga di ruang tunggu mulai resah karena nomor antrean elektronik mati. Langkah pertama yang paling tepat Anda lakukan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Tetap duduk di balik meja loket sampai listrik menyala kembali",
+        "B": "Meminta seluruh warga pulang dulu dan datang lagi besok",
+        "C": "Segera menyampaikan informasi secara ramah dan transparan mengenai estimasi waktu pemulihan sambil mencatat urutan antrean secara manual agar layanan segera lanjut",
+        "D": "Menyalahkan pihak penyedia listrik di depan warga agar instansi tidak disalahkan",
+        "E": "Menutup pintu loket sementara agar warga tidak bertanya terus-menerus"
+      },
+      "kunci": "C",
+      "bobot": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Pelayanan Publik: Transparansi informasi, sikap tenang & ramah, serta inisiatif solusi alternatif (antrean manual) saat kendala teknis (Opsi C = 5 poin)."
+    },
+    {
+      "id": 67,
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "pertanyaan": "Seorang warga datang ke loket Anda dengan membawa dokumen yang ternyata merupakan kewenangan dinas lain di gedung berbeda. Warga tersebut sudah mengantre selama 40 menit dan tampak kecewa. Respons terbaik Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Mengatakan singkat bahwa ia salah alamat lalu memanggil antrean berikutnya",
+        "B": "Menyampaikan permohonan maaf atas ketidaknyamanannya, menjelaskan secara jelas dinas tujuan yang benar, serta memberikan petunjuk lokasi dan syarat berkasnya agar tidak bolak-balik",
+        "C": "Menyuruhnya bertanya kepada petugas keamanan di depan gerbang",
+        "D": "Menerima berkasnya saja lalu menumpuknya di meja tanpa tindak lanjut",
+        "E": "Menegurnya karena tidak membaca papan informasi sebelum mengambil antrean"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Pelayanan Publik: Pelayanan prima tetap memberi bantuan informasi yang jelas dan empatik meski urusannya berada di unit lain (Opsi B = 5 poin)."
+    },
+    {
+      "id": 68,
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "pertanyaan": "Anda menemukan bahwa salah satu formulir layanan di instansi Anda masih menggunakan istilah teknis birokrasi yang sulit dipahami masyarakat umum sehingga banyak pemohon salah mengisi. Tindakan terbaik Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Membiarkannya karena masyarakat seharusnya berusaha memahami istilah resmi pemerintah",
+        "B": "Membantu mengisi satu per satu hanya jika pemohon meminta tolong",
+        "C": "Mengusulkan penyederhanaan bahasa formulir kepada pimpinan serta membuat contoh pengisian yang mudah dibaca di meja pelayanan",
+        "D": "Mengembalikan setiap formulir yang salah isi tanpa menjelaskan letak kesalahannya",
+        "E": "Mengganti isi formulir sendiri secara sepihak tanpa persetujuan pimpinan"
+      },
+      "kunci": "C",
+      "bobot": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Pelayanan Publik: Perbaikan kualitas pelayanan secara berkesinambungan dan terstruktur sesuai prosedur (Opsi C = 5 poin)."
+    },
+    {
+      "id": 69,
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "pertanyaan": "Ketika waktu istirahat siang baru saja dimulai, seorang ibu yang membawa bayi dan datang dari kecamatan terpencil baru tiba di loket Anda dengan wajah cemas karena takut harus menunggu lama. Sikap Anda yang paling tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Tetap menutup loket karena jam istirahat adalah hak mutlak pegawai",
+        "B": "Memintanya menunggu satu jam di ruang tunggu sambil saya makan siang",
+        "C": "Meluangkan waktu sejenak untuk melayani atau memastikan ada petugas piket bergilir yang segera menanganinya terlebih dahulu sebelum saya beristirahat",
+        "D": "Menyuruhnya kembali pada sesi sore hari jika tidak mau menunggu",
+        "E": "Memintanya menyerahkan berkas ke satpam untuk diproses keesokan hari"
+      },
+      "kunci": "C",
+      "bobot": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Pelayanan Publik: Empati pada kelompok rentan/prioritas (ibu membawa bayi dari daerah jauh) dan pelayanan tulus tanpa pamrih (Opsi C = 5 poin)."
+    },
+    {
+      "id": 70,
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "pertanyaan": "Hasil survei indeks kepuasan masyarakat (IKM) triwulan ini menunjukkan skor keramahan petugas di unit Anda menurun dibanding periode lalu. Sebagai bagian dari tim pelayanan, sikap Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Merasa hasil survei tersebut tidak objektif karena saya merasa sudah bekerja baik",
+        "B": "Menjadikan hasil survei sebagai bahan evaluasi diri, berdiskusi dengan tim untuk memperbaiki standar layanan, dan meningkatkan keramahan komunikasi",
+        "C": "Menyalahkan rekan loket lain yang sering terlihat kurang senyum",
+        "D": "Mengabaikan hasil survei karena yang terpenting dokumen warga selesai dicetak",
+        "E": "Meminta masyarakat hanya mengisi skor tinggi pada survei berikutnya"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Pelayanan Publik: Terbuka terhadap umpan balik publik dan berkomitmen pada perbaikan berkelanjutan (Opsi B = 5 poin)."
+    },
+    {
+      "id": 71,
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "pertanyaan": "Seorang pemohon menawarkan jasa perantara (calo) untuk mempercepat pengurusan berkas sejumlah warga lain di loket Anda. Sikap tegas dan tepat yang harus Anda ambil adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Melayani berkas tersebut selama kelengkapan administrasinya lengkap tanpa peduli siapa yang membawa",
+        "B": "Menolak praktik percaloan secara tegas dan sopan, serta menjelaskan prosedur pelayanan langsung dan surat kuasa resmi yang sah sesuai aturan",
+        "C": "Meminta imbalan kecil agar berkas bawaan calo dapat diprioritaskan",
+        "D": "Mengusir calo tersebut dengan kata-kata kasar di tengah ruang tunggu",
+        "E": "Membiarkan rekan loket lain yang menanganinya agar saya tidak terlibat"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "hint": "Cara penyelesaian TKP Pelayanan Publik: Tutup celah percaloan dengan tegas namun tetap santun dan edukatif sesuai koridor aturan (Opsi B = 5 poin)."
+    },
+    {
+      "id": 72,
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "pertanyaan": "Sebuah layanan publik yang biasanya selesai dalam 3 hari kerja mengalami keterlambatan karena adanya pemeliharaan server pusat. Banyak pemohon menanyakan kepastian jadwal selesai. Tindakan paling tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Tidak membalas pesan warga sampai server kembali normal",
+        "B": "Memberikan janji selesai besok meskipun belum ada kepastian dari pusat",
+        "C": "Menginformasikan kendala pemeliharaan secara jujur beserta estimasi waktu penyelesaian yang realistis melalui kanal informasi resmi dan pesan langsung kepada pemohon terdampak",
+        "D": "Meminta pemohon datang mengecek langsung ke kantor setiap pagi",
+        "E": "Menyuruh warga menghubungi langsung kementerian pusat jika ingin protes"
+      },
+      "kunci": "C",
+      "bobot": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Pelayanan Publik: Komunikasi proaktif, jujur, dan memberikan kepastian layanan yang realistis kepada masyarakat (Opsi C = 5 poin)."
+    },
+    {
+      "id": 73,
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "pertanyaan": "Seorang warga yang tidak terbiasa menggunakan aplikasi daring datang ke kantor karena kesulitan mendaftar layanan melalui sistem online yang baru diwajibkan. Tindakan terbaik Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menyuruhnya pulang dan meminta anaknya mendaftarkan dari rumah",
+        "B": "Membantunya memandu langkah pendaftaran di pojok layanan mandiri dengan sabar agar ia sekaligus paham cara menggunakannya di masa mendatang",
+        "C": "Mengatakan bahwa era digital menuntut semua orang bisa mandiri tanpa dibantu",
+        "D": "Mengisikan seluruh datanya tanpa menjelaskan apa pun sambil terlihat terburu-buru",
+        "E": "Memintanya membayar jasa pengetikan di luar kantor"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Pelayanan Publik: Ramah, sabar, inklusif, dan memberdayakan masyarakat menghadapi layanan digital (Opsi B = 5 poin)."
+    },
+    {
+      "id": 74,
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "pertanyaan": "Dalam rapat koordinasi persiapan kegiatan besar instansi, dua bidang berbeda berselisih pendapat mengenai pembagian tugas lapangan sehingga rapat berjalan buntu. Sebagai peserta rapat, kontribusi terbaik yang Anda lakukan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Diam saja agar tidak memihak salah satu bidang",
+        "B": "Membela bidang sendiri agar mendapat porsi pekerjaan yang lebih ringan",
+        "C": "Mengusulkan pemetaan beban kerja secara objektif berdasarkan keahlian masing-masing bidang dan menawarkan skema kolaborasi yang adil",
+        "D": "Meminta rapat dihentikan dan seluruh keputusan diserahkan kepada pimpinan tertinggi saja",
+        "E": "Mengerjakan bagian sendiri lebih dulu tanpa menunggu kesepakatan rapat"
+      },
+      "kunci": "C",
+      "bobot": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "hint": "Cara penyelesaian TKP Jejaring Kerja: Dorong peran aktif semua pihak dan jadi penengah yang objektif demi tujuan organisasi (Opsi C = 5 poin)."
+    },
+    {
+      "id": 75,
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "pertanyaan": "Instansi Anda menjalin kemitraan dengan perguruan tinggi lokal untuk mengkaji solusi kemacetan daerah. Beberapa rekan Anda skeptis bahwa masukan akademisi terlalu teoritis. Sikap Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Ikut menolak kerja sama karena birokrasi lebih paham kondisi lapangan",
+        "B": "Menyambut baik kolaborasi tersebut, menjembatani data lapangan instansi dengan metode analisis akademisi agar menghasilkan rekomendasi yang aplikatif",
+        "C": "Membiarkan pihak kampus bekerja sendiri lalu mengabaikan hasilnya jika tidak cocok",
+        "D": "Menerima seluruh teori kampus mentah-mentah tanpa uji kelayakan lapangan",
+        "E": "Hanya hadir pada acara seremonial penandatanganan nota kesepahaman"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Jejaring Kerja: Kolaborasi eksternal (pentahelix/akademisi) harus disinergikan antara teori dan praktik lapangan agar berdampak nyata (Opsi B = 5 poin)."
+    },
+    {
+      "id": 76,
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "pertanyaan": "Salah satu anggota tim Anda sering terlambat mengumpulkan bahan rapat, tetapi sebenarnya ia sangat teliti dalam verifikasi angka. Sebagai ketua tim, cara terbaik mengelola kolaborasi dengannya adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Mengeluarkannya dari tim karena sering menghambat jadwal",
+        "B": "Mengambil alih seluruh pekerjaannya setiap menjelang rapat",
+        "C": "Berdiskusi secara terbuka untuk memahami kendala waktunya, menyepakati tenggat antara (milestone) yang jelas, dan memaksimalkan ketelitiannya pada tahap pemeriksaan akhir",
+        "D": "Menegurnya dengan keras di grup pesan tim agar menjadi pelajaran bagi anggota lain",
+        "E": "Membiarkan keterlambatannya selama hasil akhirnya akurat"
+      },
+      "kunci": "C",
+      "bobot": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Jejaring Kerja: Memelihara kolaborasi internal dengan komunikasi konstruktif dan menempatkan kekuatan anggota secara tepat (Opsi C = 5 poin)."
+    },
+    {
+      "id": 77,
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "pertanyaan": "Setelah sebuah proyek lintas instansi berhasil diselesaikan dengan sangat baik, langkah terbaik yang Anda lakukan untuk menjaga jejaring kerja jangka panjang adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Langsung mengakhiri komunikasi karena proyek sudah resmi selesai",
+        "B": "Mengirimkan ucapan apresiasi, berbagi ringkasan pembelajaran proyek, dan tetap menjaga silaturahmi profesional dengan para mitra untuk peluang kolaborasi berikutnya",
+        "C": "Hanya menghubungi mitra kembali ketika instansi saya sedang membutuhkan bantuan mendesak",
+        "D": "Mengklaim keberhasilan proyek sepenuhnya sebagai prestasi unit kerja saya",
+        "E": "Menyimpan seluruh kontak mitra untuk kepentingan bisnis pribadi semata"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Jejaring Kerja: Jejaring kerja bukan hanya dibangun saat butuh, tetapi dipelihara secara berkelanjutan melalui apresiasi dan komunikasi profesional (Opsi B = 5 poin)."
+    },
+    {
+      "id": 78,
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "pertanyaan": "Seorang rekan kerja dari unit lain meminta masukan Anda mengenai rancangan SOP yang bersinggungan dengan alur kerja unit Anda. Saat itu pekerjaan Anda cukup padat, namun tidak mendesak hari ini juga. Sikap Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menolak karena saya sedang fokus pada target unit sendiri",
+        "B": "Menyisihkan waktu yang terukur untuk menelaah rancangan tersebut dan memberikan masukan konstruktif agar SOP lintas unit berjalan selaras",
+        "C": "Menyetujui saja tanpa membaca isinya agar cepat selesai",
+        "D": "Menyuruhnya meminta masukan ke pegawai lain yang lebih senggang",
+        "E": "Menunda balasan selama berminggu-minggu hingga ia tidak bertanya lagi"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Jejaring Kerja: Responsif membantu koordinasi lintas unit demi keselarasan tujuan organisasi (Opsi B = 5 poin)."
+    },
+    {
+      "id": 79,
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "pertanyaan": "Dalam rapat evaluasi tim, ide inovasi yang Anda usulkan tidak terpilih karena mayoritas tim menilai usulan rekan lain lebih realistis dari sisi anggaran. Reaksi Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Merasa kecewa dan memilih pasif selama pelaksanaan program",
+        "B": "Menerima keputusan tim dengan lapang dada dan mendukung penuh pelaksanaan ide terpilih agar mencapai hasil terbaik",
+        "C": "Tetap berusaha memengaruhi beberapa anggota agar menolak ide terpilih di luar rapat",
+        "D": "Meminta keluar dari tim proyek karena ide saya tidak dihargai",
+        "E": "Mendukung setengah hati sambil berharap ide tersebut menemui kendala"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Jejaring Kerja: Kedewasaan berkolaborasi berarti mengutamakan keputusan kolektif terbaik organisasi di atas ego pribadi (Opsi B = 5 poin)."
+    },
+    {
+      "id": 80,
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "pertanyaan": "Anda ditugaskan mengoordinasikan relawan masyarakat dan petugas dinas dalam kegiatan bakti sosial penanaman pohon. Agar kedua kelompok dapat bekerja kompak di lapangan, langkah terbaik Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Memisahkan area kerja petugas dinas dan relawan agar tidak saling mengganggu",
+        "B": "Menyelenggarakan pengarahan singkat bersama untuk menyamakan tujuan, membagi peran secara jelas dalam tim campuran, dan memastikan komunikasi lapangan berjalan hangat",
+        "C": "Menyerahkan pekerjaan fisik berat sepenuhnya kepada relawan masyarakat",
+        "D": "Membiarkan masing-masing kelompok bekerja sesuai inisiatif sendiri tanpa arahan",
+        "E": "Hanya mengawasi dari tenda panitia sambil menunggu laporan akhir"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "hint": "Cara penyelesaian TKP Jejaring Kerja: Sinergi internal-eksternal yang efektif dimulai dari penyamaan tujuan, pembagian peran jelas, dan kolaborasi inklusif (Opsi B = 5 poin)."
+    },
+    {
+      "id": 81,
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "pertanyaan": "Ketika menghadiri jamuan makan bersama mitra kerja dari daerah lain, disajikan makanan tradisional setempat yang tidak biasa Anda konsumsi namun halal dan aman bagi kesehatan Anda. Sikap yang paling santun adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menolak mentah-mentah sambil menunjukkan ekspresi kurang suka",
+        "B": "Mencicipinya secukupnya dengan penuh penghargaan sebagai bentuk menghormati tuan rumah dan kekayaan budaya lokal",
+        "C": "Meminta tuan rumah memesankan makanan cepat saji dari luar di depan tamu lain",
+        "D": "Mengambil banyak lalu membuangnya secara diam-diam",
+        "E": "Mengomentari bahwa masakan daerah asal saya jauh lebih lezat"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Sosial Budaya: Penghargaan terhadap keragaman budaya ditunjukkan lewat etika dan apresiasi tulus terhadap tradisi setempat (Opsi B = 5 poin)."
+    },
+    {
+      "id": 82,
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "pertanyaan": "Di instansi Anda terdapat ruang ibadah bersama yang digunakan bergantian oleh pegawai. Suatu hari Anda melihat beberapa pegawai berbincang terlalu keras tepat di depan ruang ibadah saat rekan lain sedang beribadah. Tindakan Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Membiarkannya karena mereka berada di area koridor umum",
+        "B": "Mengingatkan mereka secara halus dan sopan agar mengecilkan suara atau berpindah tempat demi menghormati rekan yang sedang beribadah",
+        "C": "Membentak mereka agar segera bubar dari koridor tersebut",
+        "D": "Melaporkan langsung ke bagian disiplin pegawai untuk diberi surat peringatan",
+        "E": "Ikut bergabung berbincang namun dengan suara pelan"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Sosial Budaya: Toleransi aktif menjaga kenyamanan ibadah sesama dengan cara komunikasi yang santun (Opsi B = 5 poin)."
+    },
+    {
+      "id": 83,
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "pertanyaan": "Saat melakukan survei lapangan di daerah pedalaman, warga setempat lebih nyaman berkomunikasi menggunakan bahasa daerah mereka yang hanya sedikit Anda pahami. Langkah terbaik Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Memaksa warga tetap menggunakan bahasa Indonesia baku agar cepat selesai",
+        "B": "Berusaha mempelajari sapaan dasar bahasa setempat dengan ramah serta menggandeng tokoh lokal atau pendamping sebagai penerjemah agar komunikasi akurat dan hangat",
+        "C": "Mengisi sebagian data survei berdasarkan perkiraan sendiri tanpa bertanya detail",
+        "D": "Membatalkan wawancara di kampung tersebut dan pindah ke pusat kota",
+        "E": "Menunjukkan rasa kesal karena komunikasi berjalan lambat"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Sosial Budaya: Adaptif, menghargai bahasa/budaya lokal, dan mencari jembatan komunikasi agar tujuan kerja tetap tercapai (Opsi B = 5 poin)."
+    },
+    {
+      "id": 84,
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "pertanyaan": "Salah satu rekan kerja Anda mengalami musibah kematian anggota keluarganya. Meskipun ia berbeda agama dan keyakinan dengan Anda, sikap yang paling tepat sebagai wujud empati sosial budaya adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Tidak menyampaikan belasungkawa karena khawatir salah ucap",
+        "B": "Menyampaikan ucapan turut berduka cita yang tulus, memberikan dukungan moral/bantuan sesuai kemampuan, dan menghormati tata cara duka keluarganya",
+        "C": "Hanya mengirim stiker singkat di grup kantor tanpa menyapa langsung",
+        "D": "Memintanya segera kembali masuk kerja agar pekerjaan tim tidak tertunda",
+        "E": "Menghindari percakapan dengannya selama beberapa minggu ke depan"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Sosial Budaya: Empati kemanusiaan melampaui perbedaan keyakinan untuk membangun hubungan sosial yang harmonis (Opsi B = 5 poin)."
+    },
+    {
+      "id": 85,
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "pertanyaan": "Dalam sebuah diskusi kerja, dua rekan Anda yang berasal dari latar belakang budaya berbeda mengalami salah paham: rekan A terbiasa berbicara lugas dan keras, sedangkan rekan B menganggap nada bicara tersebut sebagai kemarahan. Sebagai rekan kerja yang memahami situasi ini, Anda akan ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Membenarkan rekan B bahwa rekan A memang bersikap tidak sopan",
+        "B": "Membiarkan keduanya saling mendiamkan hingga konflik mereda sendiri",
+        "C": "Membantu meluruskan kesalahpahaman secara hangat dengan menjelaskan perbedaan gaya komunikasi budaya masing-masing agar keduanya saling memahami",
+        "D": "Menyuruh rekan A mengubah total karakter bicaranya saat itu juga",
+        "E": "Menceritakan kejadian tersebut kepada pegawai lain sebagai bahan obrolan"
+      },
+      "kunci": "C",
+      "bobot": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Sosial Budaya: Kompetensi lintas budaya (intercultural awareness) membantu menjembatani perbedaan gaya komunikasi demi keharmonisan tim (Opsi C = 5 poin)."
+    },
+    {
+      "id": 86,
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "pertanyaan": "Instansi Anda mengadakan acara 'Hari Budaya Nusantara' di mana pegawai diajak mengenakan pakaian adat dari berbagai daerah di Indonesia. Sikap Anda terhadap kegiatan tersebut adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menganggapnya kegiatan tidak penting yang mengganggu fokus pekerjaan",
+        "B": "Berpartisipasi aktif dengan antusias dan menjadikannya ajang saling mengenal serta mengapresiasi kekayaan budaya rekan kerja dari berbagai daerah",
+        "C": "Hanya ikut jika diwajibkan dan ada absensi kehadiran dari pimpinan",
+        "D": "Menolak memakai pakaian adat daerah lain selain daerah asal saya sendiri",
+        "E": "Mengajukan izin cuti tepat pada hari pelaksanaan acara agar tidak perlu ikut"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Sosial Budaya: Antusias merayakan keberagaman budaya sebagai perekat integrasi sosial di tempat kerja (Opsi B = 5 poin)."
+    },
+    {
+      "id": 87,
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "pertanyaan": "Di lingkungan perumahan baru tempat Anda tinggal, terdapat perbedaan kebiasaan antara warga lama dan warga pendatang terkait penggunaan fasilitas umum balai warga. Sebagai warga baru yang juga seorang ASN, peran positif yang dapat Anda ambil adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Hanya bergaul dengan sesama pendatang dan membentuk kelompok sendiri",
+        "B": "Aktif hadir dalam pertemuan warga, mendengarkan kedua belah pihak secara objektif, dan mendukung penyusunan aturan pemakaian bersama yang adil",
+        "C": "Mengkritik warga lama karena dianggap kurang modern",
+        "D": "Tidak pernah menggunakan fasilitas umum agar terhindar dari konflik",
+        "E": "Menuntut ketua RT memprioritaskan warga pendatang yang membayar iuran lebih besar"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Sosial Budaya: ASN berperan sebagai perekat sosial yang mendorong integrasi dan musyawarah yang adil di masyarakat (Opsi B = 5 poin)."
+    },
+    {
+      "id": 88,
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "pertanyaan": "Saat merekrut peserta magang untuk proyek sosial kemasyarakatan, Anda melihat seorang pelamar yang memiliki kemampuan sangat baik namun berasal dari daerah terpencil dengan akses pendidikan terbatas dan gaya bicara yang kurang percaya diri. Keputusan Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Langsung menggugurkannya karena penampilannya kurang meyakinkan",
+        "B": "Menilainya secara objektif berdasarkan kompetensi serta potensinya, dan memberikan kesempatan setara serta bimbingan komunikasi jika diterima",
+        "C": "Menerimanya semata-mata karena rasa kasihan meskipun tidak memenuhi syarat minimal",
+        "D": "Memprioritaskan pelamar dari universitas besar di kota metropolitan saja",
+        "E": "Memberikan tugas-tugas administratif ringan saja agar ia tidak perlu berinteraksi"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Sosial Budaya: Nondiskriminasi, objektivitas, dan memberi kesempatan setara tanpa prasangka latar belakang sosial (Opsi B = 5 poin)."
+    },
+    {
+      "id": 89,
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi TIK",
+      "pertanyaan": "Instansi Anda mewajibkan peralihan penyimpanan arsip fisik ke sistem komputasi awan (cloud) resmi pemerintah dalam waktu satu bulan. Sebagai koordinator arsip unit, langkah strategis pertama Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menunda proses digitalisasi hingga minggu terakhir batas waktu",
+        "B": "Menyusun jadwal pemindaian bertahap, mempelajari standar penamaan file dan hak akses keamanan, lalu melatih staf unit agar transisi berjalan lancar",
+        "C": "Mengunggah seluruh file secara acak ke akun penyimpanan pribadi gratis agar cepat",
+        "D": "Meminta pengecualian kepada pimpinan agar unit saya tetap memakai arsip kertas",
+        "E": "Membebankan seluruh pekerjaan pemindaian kepada satu pegawai termuda saja"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Adaptasi TIK: Adaptif, terstruktur, memperhatikan tata kelola keamanan data, dan kolaboratif membimbing tim (Opsi B = 5 poin)."
+    },
+    {
+      "id": 90,
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi TIK",
+      "pertanyaan": "Saat bekerja dari lokasi luar kantor menggunakan jaringan Wi-Fi publik di sebuah kafe, Anda perlu mengakses dasbor sistem internal instansi yang memuat data sensitif. Tindakan paling aman dan bijak adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Langsung masuk ke sistem menggunakan Wi-Fi publik tanpa pengamanan tambahan",
+        "B": "Menggunakan jaringan seluler pribadi (tethering) dan/atau koneksi VPN resmi instansi serta memastikan layar tidak mudah diintip orang sekitar",
+        "C": "Menyimpan kata sandi di peramban agar tidak perlu mengetik ulang di tempat umum",
+        "D": "Meminta rekan kantor membacakan data rahasia lewat telepon dengan pengeras suara",
+        "E": "Menunda pekerjaan penting hingga esok hari meskipun tenggat waktunya malam ini"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Adaptasi TIK: Keamanan informasi dan etika digital saat mobile working (hindari Wi-Fi publik tanpa enkripsi/VPN untuk data sensitif). Opsi B = 5 poin."
+    },
+    {
+      "id": 91,
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi TIK",
+      "pertanyaan": "Perangkat lunak analisis data yang biasa digunakan di instansi Anda baru saja merilis pembaruan besar dengan antarmuka dan fitur otomatisasi baru yang jauh lebih cepat, tetapi Anda belum terbiasa menggunakannya. Sikap Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menolak memperbarui aplikasi agar tetap nyaman dengan versi lama",
+        "B": "Meluangkan waktu mempelajari fitur baru melalui dokumentasi resmi atau tutorial, mengujinya pada data sampel, lalu menerapkannya untuk meningkatkan produktivitas",
+        "C": "Mengeluh kepada tim IT karena pembaruan justru membuat bingung",
+        "D": "Menunggu sampai ada pelatihan tatap muka resmi tahun depan",
+        "E": "Meminta rekan kerja lain mengerjakan seluruh olah data menggunakan versi baru"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Adaptasi TIK: Pembelajar mandiri yang terbuka terhadap pembaruan teknologi demi efisiensi kerja (Opsi B = 5 poin)."
+    },
+    {
+      "id": 92,
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi TIK",
+      "pertanyaan": "Anda menerima pesan berantai di grup komunitas yang berisi kabar kebijakan baru pemerintah dengan tampilan tangkapan layar yang mencurigakan dan memicu kepanikan warga. Langkah literasi digital yang paling tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Segera meneruskannya ke grup keluarga agar mereka bersiap-siap",
+        "B": "Memeriksa kebenarannya terlebih dahulu melalui portal resmi instansi terkait atau kanal cek fakta, dan membagikan klarifikasi resmi jika terbukti hoaks",
+        "C": "Mengomentari pesan tersebut dengan emosi agar pengirimnya jera",
+        "D": "Mempercayainya langsung karena dikirim oleh orang yang cukup dikenal",
+        "E": "Menyimpan tangkapan layar tersebut untuk diunggah ulang ke status pribadi"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Adaptasi TIK: Prinsip saring sebelum sharing (verifikasi fakta ke sumber resmi) dan edukasi anti-hoaks (Opsi B = 5 poin)."
+    },
+    {
+      "id": 93,
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi TIK",
+      "pertanyaan": "Seorang pegawai senior di ruangan Anda kesulitan mengikuti rapat koordinasi daring karena belum paham cara membagikan layar (share screen) dan mengatur mikrofon. Padahal rapat akan dimulai 10 menit lagi. Tindakan Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Membiarkannya belajar sendiri karena semua pegawai seharusnya sudah paham teknologi dasar",
+        "B": "Membantunya menyiapkan pengaturan audio dan share screen dengan sabar, lalu menuliskan panduan singkat langkah-langkahnya agar ia lebih percaya diri pada rapat berikutnya",
+        "C": "Mengambil alih laptopnya tanpa menjelaskan apa yang saya klik agar cepat",
+        "D": "Menyuruhnya meminta bantuan petugas IT yang sedang sibuk di lantai lain",
+        "E": "Menertawakan kesulitannya sebagai candaan ringan di ruangan"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Adaptasi TIK: Berbagi literasi TIK secara empatik dan memberdayakan rekan kerja lintas generasi (Opsi B = 5 poin)."
+    },
+    {
+      "id": 94,
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi TIK",
+      "pertanyaan": "Untuk mempercepat pembuatan laporan mingguan, Anda berhasil membuat skrip/templat otomatisasi yang memangkas waktu kerja dari 4 jam menjadi 20 menit. Sikap terbaik Anda terhadap inovasi kecil tersebut adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menyimpannya sendiri saja agar saya terlihat paling cepat dan unggul dibanding rekan lain",
+        "B": "Mengujinya hingga bebas kesalahan, lalu membagikannya beserta panduan penggunaannya kepada tim dan pimpinan agar bermanfaat bagi kinerja seluruh unit",
+        "C": "Menjual templat tersebut kepada rekan kerja di instansi lain untuk keuntungan pribadi",
+        "D": "Menggunakannya diam-diam lalu menghabiskan sisa waktu kerja untuk bermain gawai",
+        "E": "Tidak menggunakannya karena khawatir dianggap melanggar kebiasaan kerja manual"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Adaptasi TIK: Pemanfaatan TIK secara kolaboratif dan beretika untuk mendorong produktivitas organisasi secara luas (Opsi B = 5 poin)."
+    },
+    {
+      "id": 95,
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi TIK",
+      "pertanyaan": "Ketika menggunakan perangkat komputer kantor secara bergantian (shift) dengan rekan kerja lain, kebiasaan keamanan digital yang paling tepat Anda terapkan setiap selesai bertugas adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Membiarkan akun email dan aplikasi dinas tetap login agar rekan shift berikutnya mudah melihat",
+        "B": "Selalu melakukan logout dari seluruh akun pribadi/dinas, menghapus file unduhan sensitif yang tidak perlu, dan mengunci layar komputer sesuai standar keamanan",
+        "C": "Menempelkan catatan kata sandi di pinggir monitor agar tidak lupa",
+        "D": "Mematikan komputer secara paksa dengan mencabut kabel listrik setiap selesai kerja",
+        "E": "Menyimpan seluruh dokumen kerja di flashdisk pribadi lalu menghapus salinan di server kantor"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Adaptasi TIK: Kebersihan keamanan siber (cyber hygiene) wajib dijaga pada perangkat bersama (logout, jaga kredensial, lindungi data). Opsi B = 5 poin."
+    },
+    {
+      "id": 96,
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "pertanyaan": "Di tengah pengerjaan laporan penting, Anda menyadari adanya ketidaksesuaian data antara tabel rekapitulasi lapangan dan ringkasan eksekutif padahal laporan harus diserahkan dua jam lagi. Tindakan paling profesional adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Tetap menyerahkan laporan apa adanya karena waktunya sudah mepet dan kemungkinan tidak terbaca detail",
+        "B": "Segera menelusuri sumber ketidaksesuaian data, melakukan koreksi secara cermat, dan menginformasikan secara jujur ke pimpinan jika butuh tambahan waktu singkat demi akurasi",
+        "C": "Mengubah angka di ringkasan eksekutif secara kira-kira agar terlihat cocok dengan tabel",
+        "D": "Menyalahkan tim pengumpul data lapangan di depan pimpinan sebelum memeriksa ulang",
+        "E": "Menghapus tabel lampiran agar ketidaksesuaian tidak terlihat"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Profesionalisme: Akuntabilitas, ketelitian, dan integritas data jauh lebih utama daripada sekadar cepat tetapi keliru (Opsi B = 5 poin)."
+    },
+    {
+      "id": 97,
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "pertanyaan": "Anda mengalami masalah pribadi di rumah yang cukup menguras pikiran, sementara hari ini Anda dijadwalkan memimpin presentasi penting di hadapan mitra kerja eksternal. Sikap profesional yang harus Anda tunjukkan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menceritakan masalah pribadi tersebut di awal presentasi agar peserta memaklumi jika performa saya kurang baik",
+        "B": "Tetap mengelola emosi dengan baik, fokus menjalankan presentasi secara optimal sesuai standar tugas, dan menangani urusan pribadi secara proporsional di luar agenda kerja",
+        "C": "Membatalkan presentasi secara mendadak tanpa menyiapkan pengganti",
+        "D": "Menjalankan presentasi dengan nada ketus kepada peserta yang banyak bertanya",
+        "E": "Meminta staf junior menggantikan presentasi secara tiba-tiba tanpa pengarahan"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Profesionalisme: Kemampuan memisahkan urusan pribadi dan profesional serta menjaga kualitas performa kerja (Opsi B = 5 poin)."
+    },
+    {
+      "id": 98,
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "pertanyaan": "Instansi Anda menetapkan target kinerja baru yang 20% lebih tinggi daripada tahun lalu dengan jumlah SDM yang tetap. Respons profesional Anda terhadap tantangan tersebut adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Langsung memprotes kebijakan tersebut karena dianggap tidak realistis",
+        "B": "Menganalisis ulang alur kerja untuk menemukan bagian yang bisa diefisienkan, menyusun rencana kerja terukur, dan berkomitmen mengupayakan pencapaian target secara optimal",
+        "C": "Bekerja dengan ritme biasa saja karena yang penting sudah hadir setiap hari",
+        "D": "Memanipulasi laporan capaian agar di atas kertas terlihat memenuhi target",
+        "E": "Mengajukan pindah unit kerja ke bagian yang targetnya lebih rendah"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "hint": "Cara penyelesaian TKP Profesionalisme: Berorientasi hasil, adaptif terhadap target tinggi melalui efisiensi proses kerja, bukan pasrah atau curang (Opsi B = 5 poin)."
+    },
+    {
+      "id": 99,
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "pertanyaan": "Anda mendapat informasi bahwa seorang rekan kerja yang seharusnya menyelesaikan bagian penting dalam proyek bersama sedang sakit dan harus dirawat selama tiga hari menjelang tenggat waktu. Langkah paling profesional sebagai anggota tim adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Membiarkan bagian tersebut kosong hingga ia sembuh meskipun tenggat waktu terlewat",
+        "B": "Menghubunginya dengan empati untuk mendoakan kesembuhan, lalu berkoordinasi dengan ketua tim membagi penyelesaian sisa tugasnya secara terukur agar target proyek tetap tercapai",
+        "C": "Memintanya tetap mengerjakan tugas tersebut dari rumah sakit karena sudah menjadi tanggung jawabnya",
+        "D": "Mengeluh kepada pimpinan bahwa proyek pasti gagal karena ada anggota sakit",
+        "E": "Menunda seluruh proyek secara sepihak tanpa melapor kepada pimpinan"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Profesionalisme: Gabungkan empati kemanusiaan dengan komitmen tanggung jawab tim terhadap tenggat organisasi (Opsi B = 5 poin)."
+    },
+    {
+      "id": 100,
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "pertanyaan": "Ketika diminta memberikan penilaian kinerja terhadap rekan kerja dalam sistem penilaian 360 derajat, salah satu rekan yang Anda nilai adalah sahabat akrab Anda yang akhir-akhir ini performanya menurun. Sikap Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Memberikan nilai sempurna agar persahabatan kami tetap terjaga",
+        "B": "Memberikan penilaian secara objektif berdasarkan fakta kinerja disertai masukan perbaikan yang membangun demi perkembangan profesionalnya",
+        "C": "Meminta rekan lain mengisi formulir penilaian atas nama saya",
+        "D": "Memberikan nilai sangat rendah agar ia langsung mendapat sanksi",
+        "E": "Mengosongkan sebagian indikator penilaian agar tidak perlu menilai kelemahannya"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Profesionalisme: Objektivitas dan akuntabilitas dalam evaluasi kinerja, bukan subjektivitas pertemanan (Opsi B = 5 poin)."
+    },
+    {
+      "id": 101,
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "pertanyaan": "Anda mendapat kesempatan mengikuti pelatihan teknis bersertifikat yang dibiayai oleh negara selama lima hari di luar kota. Komitmen profesional yang seharusnya Anda tunjukkan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Mengikuti sesi pembukaan dan penutupan saja, lalu menggunakan sisa hari untuk berwisata",
+        "B": "Mengikuti seluruh sesi pelatihan secara serius, menyelesaikan evaluasi dengan baik, dan menerapkan serta membagikan ilmu yang diperoleh di unit kerja sekembalinya dari pelatihan",
+        "C": "Mengikuti pelatihan secukupnya asalkan mendapatkan sertifikat kehadiran",
+        "D": "Menyimpan materi pelatihan untuk kepentingan pribadi tanpa menerapkannya di kantor",
+        "E": "Meminta uang saku pelatihan dinaikkan sebelum bersedia berangkat"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "hint": "Cara penyelesaian TKP Profesionalisme: Tanggung jawab atas amanah anggaran negara dengan memaksimalkan pembelajaran dan diseminasi ilmu ke organisasi (Opsi B = 5 poin)."
+    },
+    {
+      "id": 102,
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "pertanyaan": "Saat menjalankan tugas pemeriksaan berkas, Anda menerima instruksi lisan dari seorang pejabat unit lain yang bertentangan dengan standar operasional prosedur (SOP) tertulis yang berlaku di unit Anda. Sikap paling tepat adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Langsung mengikuti instruksi lisan tersebut karena ia berpangkat lebih tinggi",
+        "B": "Menolak secara santun dengan merujuk pada SOP tertulis yang berlaku dan mengonfirmasikannya kepada atasan langsung saya agar tercatat secara akuntabel",
+        "C": "Berdebat keras dengan pejabat tersebut di ruang kerja terbuka",
+        "D": "Menjalankan instruksi tersebut diam-diam tanpa mencatatnya di buku register",
+        "E": "Mengabaikan instruksi tersebut tanpa memberikan tanggapan apa pun"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Profesionalisme: Patuh pada SOP dan tata kelola akuntabel dengan komunikasi profesional serta eskalasi ke atasan langsung (Opsi B = 5 poin)."
+    },
+    {
+      "id": 103,
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "pertanyaan": "Setelah menyelesaikan proyek besar lebih cepat dari jadwal, Anda masih memiliki beberapa hari kerja sebelum penugasan berikutnya dimulai. Hal paling produktif dan profesional yang Anda lakukan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Menghabiskan jam kerja untuk berselancar di media sosial dan menonton video hiburan",
+        "B": "Mendokumentasikan pembelajaran proyek (lessons learned), merapikan arsip kerja, serta menawarkan bantuan kepada rekan tim yang masih memiliki beban kerja tinggi",
+        "C": "Datang terlambat dan pulang lebih awal karena pekerjaan utama sudah beres",
+        "D": "Mengambil pekerjaan sampingan pribadi di komputer kantor",
+        "E": "Menyembunyikan fakta bahwa proyek sudah selesai agar tidak diberi tugas tambahan"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Profesionalisme: Inisiatif kontribusi berkelanjutan, dokumentasi kerja rapi, dan kepedulian terhadap tim (Opsi B = 5 poin)."
+    },
+    {
+      "id": 104,
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "pertanyaan": "Dalam sebuah diskusi santai di kantin kantor, seorang pegawai melontarkan pernyataan bahwa kekerasan boleh dilakukan terhadap kelompok yang memiliki keyakinan berbeda demi menegakkan kebenaran versinya. Respons paling bijak yang Anda berikan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Mengangguk saja agar suasana makan siang tetap tenang",
+        "B": "Menyampaikan dengan tenang namun tegas bahwa kekerasan dan pemaksaan kehendak tidak dibenarkan dalam hukum negara maupun nilai Pancasila, serta mengajak mengedepankan dialog damai",
+        "C": "Membalasnya dengan ancaman fisik agar ia merasakan sendiri akibat kekerasan",
+        "D": "Ikut membenarkan pendapatnya selama tidak terjadi di lingkungan kantor",
+        "E": "Langsung pergi meninggalkan kantin tanpa sepatah kata pun"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Anti Radikalisme: Tegas menolak segala bentuk pembenaran kekerasan/pemaksaan keyakinan secara bijak dan berlandaskan Pancasila serta hukum (Opsi B = 5 poin)."
+    },
+    {
+      "id": 105,
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "pertanyaan": "Anda menemukan akun media sosial anonim yang rutin menyebarkan narasi kebencian terhadap simbol-simbol negara dan mengajak masyarakat melakukan aksi sabotase terhadap fasilitas umum. Tindakan yang paling tepat Anda lakukan adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Membagikan unggahan akun tersebut ke teman-teman agar mereka tahu ada ancaman",
+        "B": "Tidak menyebarluaskannya, memanfaatkan fitur pelaporan (report) pada platform serta melaporkan konten berbahaya tersebut ke kanal aduan resmi pemerintah/aparat berwenang",
+        "C": "Berdebat panjang di kolom komentar menggunakan kata-kata kasar",
+        "D": "Mengikuti akun tersebut untuk sekadar memantau isinya setiap hari",
+        "E": "Membiarkannya karena bukan tugas saya mengawasi internet"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Anti Radikalisme: Jangan amplifikasi propaganda radikal! Laporkan melalui fitur platform dan kanal aduan resmi negara (Opsi B = 5 poin)."
+    },
+    {
+      "id": 106,
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "pertanyaan": "Di lingkungan tempat tinggal Anda, sekelompok orang luar berusaha membubarkan kegiatan kesenian tradisional setempat dengan alasan tidak sesuai dengan paham kelompok mereka. Sikap Anda sebagai warga negara yang menjunjung anti radikalisme adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Mendukung pembubaran tersebut agar tidak terjadi perselisihan dengan kelompok pendatang",
+        "B": "Menolak segala bentuk intimidasi sepihak, berkoordinasi dengan pengurus RT/RW dan aparat keamanan setempat untuk melindungi kegiatan warga yang sah sesuai hukum",
+        "C": "Mengajak warga lain melakukan serangan balasan secara fisik terhadap kelompok tersebut",
+        "D": "Mengunci pintu rumah dan menganggap bukan urusan saya",
+        "E": "Meminta panitia kesenian menghentikan acara selamanya agar aman"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Anti Radikalisme: Tolak intimidasi/pemaksaan kehendak dan selesaikan melalui koordinasi pengurus lingkungan serta aparat hukum (Opsi B = 5 poin)."
+    },
+    {
+      "id": 107,
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "pertanyaan": "Sebagai panitia seleksi pengadaan kegiatan pembinaan karakter bagi pegawai muda di instansi Anda, kriteria utama yang Anda tekankan dalam memilih narasumber adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Narasumber yang paling populer di media sosial tanpa memeriksa rekam jejak pemikirannya",
+        "B": "Narasumber yang kompeten, berwawasan kebangsaan, moderat, inklusif, serta memiliki rekam jejak sejalan dengan Pancasila dan NKRI",
+        "C": "Narasumber yang hanya berasal dari satu latar belakang organisasi tertentu",
+        "D": "Narasumber dengan honor paling murah tanpa mempertimbangkan substansi materi",
+        "E": "Narasumber yang sering menyampaikan pernyataan kontroversial agar acara ramai"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Anti Radikalisme: Pencegahan infiltrasi paham ekstrem dimulai dari seleksi rekam jejak narasumber yang moderat dan berwawasan kebangsaan (Opsi B = 5 poin)."
+    },
+    {
+      "id": 108,
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "pertanyaan": "Seorang rekan kerja mengajak Anda bergabung ke sebuah organisasi tertutup yang secara terang-terangan menentang konstitusi UUD 1945 dan melarang anggotanya menghormati bendera Merah Putih. Sikap tegas Anda adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Ikut sekali saja untuk melihat kegiatannya agar tidak menyinggung perasaan rekan",
+        "B": "Menolak ajakan tersebut secara tegas namun bijak, menjelaskan komitmen setia pada Pancasila dan UUD 1945 sebagai ASN, serta melaporkan indikasi penyebaran paham terlarang tersebut kepada pimpinan",
+        "C": "Menolak diam-diam lalu membiarkannya merekrut pegawai muda lainnya",
+        "D": "Memutuskan hubungan kerja sama dinas dengannya meskipun mengganggu pelayanan publik",
+        "E": "Memarahi dan mempermalukannya di depan seluruh pegawai kantor"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "hint": "Cara penyelesaian TKP Anti Radikalisme: Tolak tegas keterlibatan dalam organisasi anti-konstitusi dan lindungi lingkungan instansi melalui pelaporan berjenjang (Opsi B = 5 poin)."
+    },
+    {
+      "id": 109,
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "pertanyaan": "Ketika membaca berita tentang perbedaan pandangan antarorganisasi masyarakat yang sama-sama sah secara hukum dan tidak bertentangan dengan Pancasila, sikap paling dewasa dan bijak adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Melabeli organisasi yang berbeda pandangan dengan saya sebagai kelompok radikal",
+        "B": "Menghormati keberagaman pandangan tersebut sebagai bagian dari demokrasi yang sehat selama tetap berada dalam koridor hukum dan ideologi Pancasila",
+        "C": "Menuntut pemerintah membubarkan seluruh organisasi masyarakat agar seragam",
+        "D": "Ikut memanaskan perdebatan di kolom komentar media sosial",
+        "E": "Menghindari berteman dengan siapa pun yang memiliki pandangan berbeda"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "hint": "Cara penyelesaian TKP Anti Radikalisme: Jangan mudah melabeli perbedaan yang sah! Kisi-kisi KepmenPANRB 674/2026 menegaskan: 'menerima perbedaan ideologi/pandangan yang tidak bertentangan dengan ideologi bangsa' (Opsi B = 5 poin)."
+    },
+    {
+      "id": 110,
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "pertanyaan": "Menurut Anda, indikator paling awal yang perlu diwaspadai dari seseorang yang mulai terpapar paham intoleran atau radikalisme di lingkungan kerja adalah ...",
+      "gambar_svg": "",
+      "opsi": {
+        "A": "Rajin menjalankan ibadah sesuai agamanya dengan tetap ramah dan menghormati rekan kerja lain",
+        "B": "Sikap eksklusif yang ekstrem, menganggap kelompok lain sebagai musuh, menolak nilai Pancasila, serta memaksakan kehendak keyakinannya kepada orang lain",
+        "C": "Aktif menyampaikan kritik konstruktif berbasis data dalam rapat evaluasi kinerja",
+        "D": "Memiliki hobi dan gaya berpakaian yang berbeda dari mayoritas pegawai",
+        "E": "Lebih menyukai bekerja dengan tenang di ruang kerjanya sendiri"
+      },
+      "kunci": "B",
+      "bobot": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "hint": "Cara penyelesaian TKP Anti Radikalisme: Bedakan ketaatan beragama/kritik konstruktif dengan radikalisme! Ciri radikalisme adalah eksklusivisme ekstrem, permusuhan terhadap liyan, penolakan Pancasila, dan pemaksaan kehendak (Opsi B = 5 poin)."
+    }
+  ]
+}
