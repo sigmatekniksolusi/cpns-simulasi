@@ -65,12 +65,32 @@
       from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
+    #view-exam {
+      height: 100vh;
+      height: 100dvh;
+    }
+    #q-text,
+    #q-hint-text,
+    #q-subcategory-badge,
+    #res-pack-title,
+    #res-status-desc {
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 639px) {
+      #view-exam footer {
+        padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+      }
+      #exam-scroll-area {
+        min-height: 0;
+        overscroll-behavior: contain;
+      }
+    }
   </style>
 </head>
 <body class="min-h-screen bg-slate-100 text-slate-900 antialiased selection:bg-sky-200 selection:text-navy-900">
 
   <!-- ==================== TOAST NOTIFICATION ==================== -->
-  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+  <div id="toast-container" class="fixed bottom-4 left-4 right-4 sm:bottom-5 sm:left-auto sm:right-5 z-50 flex flex-col gap-2 sm:w-full sm:max-w-sm pointer-events-none"></div>
 
   <!-- ==================== CUSTOM MODAL DIALOG ==================== -->
   <div id="modal-overlay" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
@@ -108,11 +128,11 @@
           </div>
         </div>
         <div class="flex items-center gap-2.5">
-          <button onclick="downloadTemplateJSON()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold border border-white/20 transition">
+          <button onclick="downloadTemplateJSON()" class="min-h-11 inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold border border-white/20 transition">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
             <span>Unduh Template JSON</span>
           </button>
-          <button onclick="toggleFullscreen()" class="btn-fullscreen inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 text-sky-100 text-xs sm:text-sm font-semibold border border-sky-400/30 transition" title="Layar Penuh">
+          <button onclick="toggleFullscreen()" class="btn-fullscreen min-h-11 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 text-sky-100 text-xs sm:text-sm font-semibold border border-sky-400/30 transition" title="Layar Penuh">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
             <span class="hidden sm:inline fs-label">Layar Penuh</span>
           </button>
@@ -184,15 +204,15 @@
                 <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                 </div>
-                <div>
+                <div class="min-w-0">
                   <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-200 text-emerald-900 mb-1">Paket Soal Terpilih &amp; Siap</span>
-                  <h3 id="bank-title" class="text-sm sm:text-base font-bold text-slate-900">-</h3>
-                  <p id="bank-meta-sub" class="text-xs text-slate-600 mt-0.5">-</p>
+                  <h3 id="bank-title" class="text-sm sm:text-base font-bold text-slate-900 break-words">-</h3>
+                  <p id="bank-meta-sub" class="text-xs text-slate-600 mt-0.5 break-words">-</p>
                 </div>
               </div>
               <button onclick="clearUploadedBank()" class="text-xs font-semibold text-red-600 hover:text-red-800 underline shrink-0">Hapus</button>
             </div>
-            <div class="grid grid-cols-4 gap-2.5 mt-4 pt-3 border-t border-emerald-200 text-center">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-4 pt-3 border-t border-emerald-200 text-center">
               <div class="bg-white rounded-lg p-2.5 border border-emerald-100">
                 <div class="text-[11px] text-slate-500 font-semibold">Total Soal</div>
                 <div id="count-total" class="text-lg font-extrabold text-navy-900">0</div>
@@ -224,7 +244,7 @@
             <!-- Jenis Formasi -->
             <div>
               <label for="select-formation" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Jenis Formasi / Kebutuhan</label>
-              <select id="select-formation" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-3 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+              <select id="select-formation" class="w-full min-h-11 rounded-xl border border-slate-300 bg-white px-3.5 py-3 text-base font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
                 <option value="umum">Kebutuhan Umum (NAB: TWK 65, TIU 80, TKP 166)</option>
                 <option value="cumlaude">Khusus Cum Laude / Diaspora (NAB: Total ≥311, TIU ≥85)</option>
                 <option value="disabilitas">Khusus Disabilitas / Putra-Putri Papua (NAB: Total ≥286, TIU ≥60)</option>
@@ -270,20 +290,20 @@
 
     <!-- BARIS 1: HEADER ATAS TETAP (TIDAK IKUT TER-SCROLL) -->
     <header class="shrink-0 w-full bg-navy-900 text-white shadow-md border-b border-navy-800 z-30">
-      <div class="w-full px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="w-full px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
         <!-- Kiri: Judul Paket & Formasi -->
         <div class="min-w-0 flex items-center gap-3">
           <div class="w-9 h-9 rounded-lg bg-sky-500/20 border border-sky-400/30 flex items-center justify-center shrink-0">
             <span class="font-extrabold text-xs text-sky-300">CAT</span>
           </div>
           <div class="min-w-0">
-            <h1 id="exam-header-title" class="text-sm sm:text-base font-bold truncate max-w-[200px] sm:max-w-sm md:max-w-md">Paket Soal</h1>
+            <h1 id="exam-header-title" class="text-sm sm:text-base font-bold truncate max-w-[170px] sm:max-w-sm md:max-w-md">Paket Soal</h1>
             <p id="exam-header-formation" class="text-[11px] sm:text-xs text-sky-200/90 truncate">Formasi: Kebutuhan Umum</p>
           </div>
         </div>
 
         <!-- Tengah: Indikator Jumlah Soal Dikerjakan (Mencolok) -->
-        <div class="flex items-center gap-2">
+        <div class="w-full sm:w-auto flex flex-wrap items-center justify-between sm:justify-start gap-2">
           <div class="px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-xs sm:text-sm font-extrabold shadow-sm flex items-center gap-1.5">
             <span class="w-2 h-2 rounded-full bg-emerald-200"></span>
             <span>Sudah: <span id="stat-answered">0</span> / <span id="stat-total">0</span></span>
@@ -295,25 +315,25 @@
         </div>
 
         <!-- Kanan: Timer Besar, Fullscreen, Selesai -->
-        <div class="flex items-center gap-2 ml-auto sm:ml-0">
+        <div class="w-full sm:w-auto flex flex-wrap items-center justify-between sm:justify-start gap-2">
           <!-- Timer -->
-          <div id="timer-box" class="flex items-center gap-2 bg-navy-950 border border-navy-700 px-3.5 py-1.5 rounded-xl">
+          <div id="timer-box" class="min-h-11 flex items-center gap-2 bg-navy-950 border border-navy-700 px-2.5 sm:px-3.5 py-1.5 rounded-xl">
             <svg class="w-4 h-4 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             <span id="timer-display" class="font-mono font-extrabold text-base sm:text-lg tracking-wider text-white">100:00</span>
-            <button onclick="togglePauseTimer()" title="Jeda / Lanjutkan Timer" class="ml-1 p-1 rounded-md bg-white/10 hover:bg-white/20 text-sky-200 transition">
+            <button onclick="togglePauseTimer()" title="Jeda / Lanjutkan Timer" class="ml-1 min-h-11 min-w-11 flex items-center justify-center rounded-md bg-white/10 hover:bg-white/20 text-sky-200 transition">
               <svg id="icon-pause" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
               <svg id="icon-play" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
             </button>
           </div>
 
           <!-- Fullscreen -->
-          <button onclick="toggleFullscreen()" class="btn-fullscreen p-2 sm:px-3 sm:py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs font-bold transition flex items-center gap-1.5" title="Layar Penuh">
+          <button onclick="toggleFullscreen()" class="btn-fullscreen min-h-11 min-w-11 p-2 sm:px-3 sm:py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs font-bold transition flex items-center justify-center gap-1.5" title="Layar Penuh">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
             <span class="hidden lg:inline fs-label">Layar Penuh</span>
           </button>
 
           <!-- Selesai Ujian -->
-          <button onclick="confirmFinishExam()" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow-sm transition">
+          <button onclick="confirmFinishExam()" class="min-h-11 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow-sm transition">
             Selesai Ujian
           </button>
         </div>
@@ -328,25 +348,27 @@
     <!-- BARIS 2: NAVIGASI KATEGORI & KOTAK CROSS-CHECK (TETAP DIAM / TIDAK IKUT TER-SCROLL) -->
     <div class="shrink-0 w-full bg-white border-b border-slate-200 shadow-sm z-20">
       <!-- Bar Kategori -->
-      <div class="w-full px-4 sm:px-6 py-2 bg-navy-800 text-white flex flex-wrap items-center justify-between gap-2">
+      <div class="w-full px-3 sm:px-6 py-2 bg-navy-800 text-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
         <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto">
-          <button id="tab-TWK" onclick="jumpToCategory('TWK')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap">TWK <span id="tab-count-TWK" class="ml-1 opacity-80">(0/0)</span></button>
-          <button id="tab-TIU" onclick="jumpToCategory('TIU')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap">TIU <span id="tab-count-TIU" class="ml-1 opacity-80">(0/0)</span></button>
-          <button id="tab-TKP" onclick="jumpToCategory('TKP')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap">TKP <span id="tab-count-TKP" class="ml-1 opacity-80">(0/0)</span></button>
+          <button id="tab-TWK" onclick="jumpToCategory('TWK')" class="min-h-11 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap">TWK <span id="tab-count-TWK" class="ml-1 opacity-80">(0/0)</span></button>
+          <button id="tab-TIU" onclick="jumpToCategory('TIU')" class="min-h-11 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap">TIU <span id="tab-count-TIU" class="ml-1 opacity-80">(0/0)</span></button>
+          <button id="tab-TKP" onclick="jumpToCategory('TKP')" class="min-h-11 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap">TKP <span id="tab-count-TKP" class="ml-1 opacity-80">(0/0)</span></button>
         </div>
-        <div class="flex items-center gap-2">
-          <button id="btn-header-next-cat" onclick="goNextCategory()" class="px-3 py-1.5 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-sky-100 border border-sky-400/30 text-xs font-bold transition">
-            Kategori Berikutnya &raquo;
+        <div class="w-full sm:w-auto flex items-center gap-2">
+          <button id="btn-header-next-cat" onclick="goNextCategory()" class="min-h-11 flex-1 sm:flex-none px-3 py-1.5 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-sky-100 border border-sky-400/30 text-xs font-bold transition">
+            <span class="hidden sm:inline">Kategori Berikutnya &raquo;</span>
+            <span class="sm:hidden">Berikutnya &raquo;</span>
           </button>
-          <button onclick="toggleNavGrid()" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition flex items-center gap-1.5">
+          <button id="btn-toggle-grid" onclick="toggleNavGrid()" aria-controls="nav-grid-section" aria-expanded="true" class="min-h-11 flex-1 sm:flex-none px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
             <svg id="grid-chevron" class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-            <span id="grid-toggle-text">Sembunyikan Kotak Soal</span>
+            <span id="grid-toggle-text" class="hidden sm:inline">Sembunyikan Kotak Soal</span>
+            <span id="grid-toggle-text-mobile" class="sm:hidden">Sembunyikan</span>
           </button>
         </div>
       </div>
 
       <!-- Panel Kotak Nomor Soal (Collapsible) -->
-      <div id="nav-grid-section" class="w-full px-4 sm:px-6 py-2.5 bg-slate-50">
+      <div id="nav-grid-section" class="w-full px-3 sm:px-6 py-2.5 bg-slate-50">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
           <!-- Legenda (Hanya 2 Status + Aktif) -->
           <div class="flex flex-wrap items-center gap-3 text-xs font-medium text-slate-600">
@@ -362,30 +384,30 @@
           </div>
         </div>
         <!-- Grid Kotak Nomor -->
-        <div class="max-h-28 overflow-y-auto pr-1">
-          <div id="question-grid" class="grid grid-cols-8 sm:grid-cols-12 md:grid-cols-[repeat(18,minmax(0,1fr))] lg:grid-cols-[repeat(22,minmax(0,1fr))] gap-1.5"></div>
+          <div class="max-h-32 sm:max-h-28 overflow-y-auto pr-1">
+          <div id="question-grid" class="grid grid-cols-6 sm:grid-cols-12 md:grid-cols-[repeat(18,minmax(0,1fr))] lg:grid-cols-[repeat(22,minmax(0,1fr))] gap-1.5"></div>
         </div>
       </div>
     </div>
 
     <!-- BARIS 3: AREA KONTEN SOAL (SCROLL INDEPENDEN) -->
-    <main id="exam-scroll-area" class="flex-1 overflow-y-auto w-full px-4 sm:px-8 py-5">
+    <main id="exam-scroll-area" class="flex-1 overflow-y-auto w-full px-3 sm:px-8 py-4 sm:py-5">
       <div class="w-full bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
         <!-- Meta Header Soal -->
-        <div class="px-5 sm:px-7 py-3.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+        <div class="px-4 sm:px-7 py-3.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
           <div class="flex flex-wrap items-center gap-2">
             <span id="q-number-badge" class="px-3 py-1 rounded-lg bg-navy-900 text-white font-extrabold text-sm">Soal No. 1</span>
             <span id="q-category-badge" class="px-2.5 py-1 rounded-lg bg-blue-100 text-blue-800 font-bold text-xs">TWK</span>
-            <span id="q-subcategory-badge" class="px-2.5 py-1 rounded-lg bg-slate-200 text-slate-700 font-semibold text-xs">Sub-Kategori</span>
+            <span id="q-subcategory-badge" class="min-w-0 px-2.5 py-1 rounded-lg bg-slate-200 text-slate-700 font-semibold text-xs">Sub-Kategori</span>
           </div>
           <!-- Tombol Hint -->
-          <button onclick="toggleHint()" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs sm:text-sm font-bold transition shadow-sm">
+          <button onclick="toggleHint()" class="min-h-11 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs sm:text-sm font-bold transition shadow-sm">
             <span>💡 Hint / Cara Penyelesaian</span>
           </button>
         </div>
 
         <!-- Isi Soal, SVG, Hint, dan Opsi -->
-        <div class="p-5 sm:p-8 space-y-5">
+        <div class="p-4 sm:p-8 space-y-5">
           <!-- Teks Soal -->
           <div id="q-text" class="text-base sm:text-lg text-slate-800 leading-relaxed whitespace-pre-line font-medium"></div>
 
@@ -410,13 +432,13 @@
     </main>
 
     <!-- BARIS 4: FOOTER NAVIGASI TETAP DI BAWAH (TIDAK IKUT TER-SCROLL) -->
-    <footer class="shrink-0 w-full bg-white border-t border-slate-200 shadow-sm z-20 px-4 sm:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
+    <footer class="shrink-0 w-full bg-white border-t border-slate-200 shadow-sm z-20 px-3 sm:px-8 py-2 sm:py-3 flex flex-wrap items-center justify-between gap-3">
       <!-- Kiri/Utama: Sebelumnya & Berikutnya berdampingan -->
-      <div class="flex items-center gap-2.5">
-        <button id="btn-prev" onclick="prevQuestion()" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-xs sm:text-sm font-bold transition flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
+      <div class="w-full sm:w-auto flex items-center gap-2.5">
+        <button id="btn-prev" onclick="prevQuestion()" class="min-h-11 flex-1 sm:flex-none justify-center px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-xs sm:text-sm font-bold transition flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
           <span>&larr; Sebelumnya</span>
         </button>
-        <button id="btn-next" onclick="nextQuestion()" class="px-5 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-xs sm:text-sm font-bold shadow-sm transition flex items-center gap-1.5">
+        <button id="btn-next" onclick="nextQuestion()" class="min-h-11 flex-1 sm:flex-none justify-center px-5 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-xs sm:text-sm font-bold shadow-sm transition flex items-center gap-1.5">
           <span id="btn-next-label">Berikutnya &rarr;</span>
         </button>
       </div>
@@ -433,27 +455,27 @@
           <p id="res-pack-title" class="text-xs sm:text-sm text-sky-200">-</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
-          <button onclick="toggleFullscreen()" class="btn-fullscreen px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/20 transition">
+          <button onclick="toggleFullscreen()" class="btn-fullscreen min-h-11 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/20 transition">
             <span class="fs-label">Layar Penuh</span>
           </button>
-          <button onclick="retryExam()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/20 transition">Ulangi Simulasi</button>
-          <button onclick="goHome()" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-navy-950 text-xs sm:text-sm font-bold transition shadow-sm">Ganti Bank Soal JSON</button>
+          <button onclick="retryExam()" class="min-h-11 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/20 transition">Ulangi Simulasi</button>
+          <button onclick="goHome()" class="min-h-11 px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-navy-950 text-xs sm:text-sm font-bold transition shadow-sm">Ganti Bank Soal JSON</button>
         </div>
       </div>
     </header>
 
     <main class="w-full px-4 sm:px-8 py-6 space-y-6 flex-1">
       <!-- Status Kelulusan Banner -->
-      <section id="res-status-banner" class="rounded-2xl p-6 shadow-sm border flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-        <div class="flex items-start gap-4">
-          <div id="res-status-icon" class="w-14 h-14 rounded-2xl flex items-center justify-center shrink-0 text-2xl font-bold"></div>
-          <div>
+      <section id="res-status-banner" class="rounded-2xl p-4 sm:p-6 shadow-sm border flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="min-w-0 flex items-start gap-3 sm:gap-4">
+          <div id="res-status-icon" class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center shrink-0 text-2xl font-bold"></div>
+          <div class="min-w-0">
             <span id="res-formation-label" class="text-xs font-bold uppercase tracking-wider opacity-80">-</span>
-            <h2 id="res-status-title" class="text-2xl sm:text-3xl font-extrabold mt-0.5">-</h2>
+            <h2 id="res-status-title" class="text-xl sm:text-3xl font-extrabold mt-0.5">-</h2>
             <p id="res-status-desc" class="text-sm mt-1 opacity-90"></p>
           </div>
         </div>
-        <div class="bg-white/95 rounded-xl px-6 py-3.5 border border-black/10 text-center min-w-[180px] self-stretch md:self-auto flex flex-col justify-center">
+        <div class="w-full md:w-auto bg-white/95 rounded-xl px-6 py-3.5 border border-black/10 text-center min-w-0 md:min-w-[180px] self-stretch md:self-auto flex flex-col justify-center">
           <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Total Skor SKD</div>
           <div class="text-3xl font-extrabold text-navy-900 mt-0.5"><span id="res-total-score">0</span> <span class="text-sm font-semibold text-slate-400">/ 550</span></div>
         </div>
@@ -461,10 +483,10 @@
 
       <!-- Rincian Skor TWK, TIU, TKP -->
       <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-sm font-extrabold text-navy-900">TWK (Wawasan Kebangsaan)</span>
-            <span id="res-pg-badge-TWK" class="px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="min-w-0 text-sm font-extrabold text-navy-900">TWK (Wawasan Kebangsaan)</span>
+            <span id="res-pg-badge-TWK" class="shrink-0 px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
           </div>
           <div class="text-3xl font-extrabold text-slate-900"><span id="res-score-TWK">0</span> <span class="text-sm font-semibold text-slate-400">/ 150</span></div>
           <div class="text-xs text-slate-500 mt-2 flex justify-between">
@@ -473,10 +495,10 @@
           </div>
         </div>
 
-        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-sm font-extrabold text-navy-900">TIU (Intelegensia Umum)</span>
-            <span id="res-pg-badge-TIU" class="px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="min-w-0 text-sm font-extrabold text-navy-900">TIU (Intelegensia Umum)</span>
+            <span id="res-pg-badge-TIU" class="shrink-0 px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
           </div>
           <div class="text-3xl font-extrabold text-slate-900"><span id="res-score-TIU">0</span> <span class="text-sm font-semibold text-slate-400">/ 175</span></div>
           <div class="text-xs text-slate-500 mt-2 flex justify-between">
@@ -485,10 +507,10 @@
           </div>
         </div>
 
-        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-sm font-extrabold text-navy-900">TKP (Karakteristik Pribadi)</span>
-            <span id="res-pg-badge-TKP" class="px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="min-w-0 text-sm font-extrabold text-navy-900">TKP (Karakteristik Pribadi)</span>
+            <span id="res-pg-badge-TKP" class="shrink-0 px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
           </div>
           <div class="text-3xl font-extrabold text-slate-900"><span id="res-score-TKP">0</span> <span class="text-sm font-semibold text-slate-400">/ 225</span></div>
           <div class="text-xs text-slate-500 mt-2 flex justify-between">
@@ -499,24 +521,24 @@
       </section>
 
       <!-- Performa Per Sub-Kategori -->
-      <section class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+      <section class="bg-white rounded-2xl p-4 sm:p-6 border border-slate-200 shadow-sm">
         <h3 class="text-base font-bold text-slate-900 mb-4">Rincian Performa per Sub-Kategori (Kisi-kisi)</h3>
         <div id="res-subcategory-bars" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4"></div>
       </section>
 
       <!-- Review & Pembahasan Lengkap -->
       <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-        <div class="p-5 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 bg-slate-50">
+        <div class="p-4 sm:p-5 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 bg-slate-50">
           <div>
             <h3 class="text-base font-bold text-slate-900">Review &amp; Pembahasan Soal</h3>
             <p class="text-xs text-slate-500">Periksa jawaban Anda, kunci/bobot setiap opsi, hint, dan pembahasan lengkap.</p>
           </div>
           <div class="flex flex-wrap items-center gap-1.5">
-            <button onclick="renderReviewList('ALL')" data-filter="ALL" class="rev-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-800 text-white">Semua</button>
-            <button onclick="renderReviewList('TWK')" data-filter="TWK" class="rev-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">TWK</button>
-            <button onclick="renderReviewList('TIU')" data-filter="TIU" class="rev-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">TIU</button>
-            <button onclick="renderReviewList('TKP')" data-filter="TKP" class="rev-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">TKP</button>
-            <button onclick="renderReviewList('WRONG_EMPTY')" data-filter="WRONG_EMPTY" class="rev-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">Salah / Kosong</button>
+            <button onclick="renderReviewList('ALL')" data-filter="ALL" class="rev-filter-btn min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-800 text-white">Semua</button>
+            <button onclick="renderReviewList('TWK')" data-filter="TWK" class="rev-filter-btn min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">TWK</button>
+            <button onclick="renderReviewList('TIU')" data-filter="TIU" class="rev-filter-btn min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">TIU</button>
+            <button onclick="renderReviewList('TKP')" data-filter="TKP" class="rev-filter-btn min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">TKP</button>
+            <button onclick="renderReviewList('WRONG_EMPTY')" data-filter="WRONG_EMPTY" class="rev-filter-btn min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">Salah / Kosong</button>
           </div>
         </div>
         <div id="review-list" class="divide-y divide-slate-200"></div>
@@ -931,7 +953,7 @@
         currentIndex: 0,
         answers: {},
         gridFilter: 'ALL',
-        gridExpanded: true
+        gridExpanded: window.matchMedia('(min-width: 640px)').matches
       };
 
       const formationNames = {
@@ -946,6 +968,7 @@
       document.getElementById('pause-banner').classList.add('hidden');
       document.getElementById('icon-pause').classList.remove('hidden');
       document.getElementById('icon-play').classList.add('hidden');
+      syncNavGridControls();
 
       switchView('view-exam');
       setGridFilter('ALL');
@@ -1038,7 +1061,7 @@
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.onclick = () => selectOption(opt.kode);
-        btn.className = 'w-full text-left p-4 rounded-xl border-2 transition flex items-start gap-3.5 cursor-pointer ' + (
+        btn.className = 'w-full min-h-11 text-left p-3 sm:p-4 rounded-xl border-2 transition flex items-start gap-3 cursor-pointer ' + (
           isSelected
             ? 'border-navy-700 bg-navy-50 text-navy-950 shadow-sm'
             : 'border-slate-200 bg-white hover:border-blue-400 hover:bg-blue-50/40 text-slate-800'
@@ -1051,7 +1074,7 @@
         // Render kode opsi, teks jawaban, dan ikon centang saat opsi aktif dipilih
         btn.innerHTML = `
           <span class="w-8 h-8 rounded-lg border font-extrabold text-sm flex items-center justify-center shrink-0 transition ${badgeCls}">${escapeHTML(opt.kode)}</span>
-          <span class="flex-1 text-sm sm:text-base leading-relaxed pt-0.5 font-medium">${escapeHTML(opt.teks)}</span>
+          <span class="min-w-0 flex-1 text-base leading-relaxed pt-0.5 font-medium break-words">${escapeHTML(opt.teks)}</span>
           ${isSelected ? '<svg class="w-5 h-5 text-navy-700 shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>' : ''}
         `;
         optContainer.appendChild(btn);
@@ -1067,7 +1090,7 @@
       const headerNextCat = document.getElementById('btn-header-next-cat');
       if (nextCat) {
         headerNextCat.classList.remove('hidden');
-        headerNextCat.innerHTML = `Kategori Berikutnya (${nextCat}) &raquo;`;
+          headerNextCat.innerHTML = `<span class="hidden sm:inline">Kategori Berikutnya (${nextCat}) &raquo;</span><span class="sm:hidden">Berikutnya (${nextCat}) &raquo;</span>`;
       } else {
         headerNextCat.classList.add('hidden');
       }
@@ -1144,9 +1167,9 @@
         document.getElementById(`tab-count-${cat}`).textContent = `(${answeredCat}/${totalCat})`;
 
         if (cat === activeCat) {
-          tab.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap bg-white text-navy-900 shadow-sm';
+          tab.className = 'min-h-11 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap bg-white text-navy-900 shadow-sm';
         } else {
-          tab.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap bg-navy-900/60 text-sky-100 hover:bg-navy-700';
+          tab.className = 'min-h-11 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition whitespace-nowrap bg-navy-900/60 text-sky-100 hover:bg-navy-700';
         }
       });
     }
@@ -1163,9 +1186,16 @@
 
     function toggleNavGrid() {
       examState.gridExpanded = !examState.gridExpanded;
-      document.getElementById('nav-grid-section').classList.toggle('hidden', !examState.gridExpanded);
-      document.getElementById('grid-chevron').classList.toggle('-rotate-90', !examState.gridExpanded);
-      document.getElementById('grid-toggle-text').textContent = examState.gridExpanded ? 'Sembunyikan Kotak Soal' : 'Tampilkan Kotak Soal';
+      syncNavGridControls();
+    }
+
+    function syncNavGridControls() {
+      const isExpanded = examState.gridExpanded;
+      document.getElementById('nav-grid-section').classList.toggle('hidden', !isExpanded);
+      document.getElementById('grid-chevron').classList.toggle('-rotate-90', !isExpanded);
+      document.getElementById('grid-toggle-text').textContent = isExpanded ? 'Sembunyikan Kotak Soal' : 'Tampilkan Kotak Soal';
+      document.getElementById('grid-toggle-text-mobile').textContent = isExpanded ? 'Sembunyikan' : 'Tampilkan';
+      document.getElementById('btn-toggle-grid').setAttribute('aria-expanded', String(isExpanded));
     }
 
     function setGridFilter(mode) {
@@ -1173,9 +1203,9 @@
       ['ALL', 'ANSWERED', 'UNANSWERED'].forEach(f => {
         const btn = document.getElementById(`filter-${f}`);
         if (f === mode) {
-          btn.className = 'px-2.5 py-1 rounded-md bg-white text-navy-900 shadow-sm transition';
+          btn.className = 'min-h-11 px-2.5 py-1.5 rounded-md bg-white text-navy-900 shadow-sm transition';
         } else {
-          btn.className = 'px-2.5 py-1 rounded-md text-slate-600 hover:text-slate-900 transition';
+          btn.className = 'min-h-11 px-2.5 py-1.5 rounded-md text-slate-600 hover:text-slate-900 transition';
         }
       });
       renderNavGrid();
@@ -1193,7 +1223,7 @@
         if (examState.gridFilter === 'UNANSWERED' && isAnswered) return;
 
         // Hanya 2 warna status: Sudah (emerald-600) atau Belum (putih border slate-300) + ring biru tebal jika aktif
-        let cls = 'h-8 rounded-lg text-xs font-bold flex items-center justify-center transition cursor-pointer select-none ';
+        let cls = 'min-h-11 sm:min-h-0 h-10 sm:h-8 rounded-lg text-xs font-bold flex items-center justify-center transition cursor-pointer select-none ';
         if (isAnswered) {
           cls += 'bg-emerald-600 text-white hover:bg-emerald-700 ';
         } else {
@@ -1370,9 +1400,9 @@
     function renderReviewList(filter) {
       document.querySelectorAll('.rev-filter-btn').forEach(btn => {
         if (btn.dataset.filter === filter) {
-          btn.className = 'rev-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-800 text-white';
+          btn.className = 'rev-filter-btn min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-800 text-white';
         } else {
-          btn.className = 'rev-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100';
+          btn.className = 'rev-filter-btn min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100';
         }
       });
 
@@ -1414,14 +1444,14 @@
 
           return `
             <div class="${rowCls}">
-              <div><strong>${escapeHTML(o.kode)}.</strong> ${escapeHTML(o.teks)} ${isUser ? '<span class="ml-1.5 px-1.5 py-0.5 rounded bg-navy-800 text-white text-[10px]">Jawaban Anda</span>' : ''}</div>
-              <span class="shrink-0 font-bold text-xs px-2 py-0.5 rounded bg-slate-100 text-slate-700 border border-slate-200">Bobot: ${o.bobot}</span>
+              <div class="min-w-0 flex-1 break-words"><strong>${escapeHTML(o.kode)}.</strong> ${escapeHTML(o.teks)} ${isUser ? '<span class="ml-1.5 px-1.5 py-0.5 rounded bg-navy-800 text-white text-[10px]">Jawaban Anda</span>' : ''}</div>
+              <span class="shrink-0 whitespace-nowrap font-bold text-xs px-2 py-0.5 rounded bg-slate-100 text-slate-700 border border-slate-200">Bobot: ${o.bobot}</span>
             </div>
           `;
         }).join('');
 
         const item = document.createElement('div');
-        item.className = 'p-5 sm:p-6 space-y-3.5';
+        item.className = 'p-4 sm:p-6 space-y-3.5';
         item.innerHTML = `
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2">
