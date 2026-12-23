@@ -157,35 +157,35 @@
         <!-- Kiri: Upload Bank Soal JSON -->
         <section class="lg:col-span-7 bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col">
           <div class="mb-4">
-            <h2 class="text-base sm:text-lg font-bold text-slate-900">1. Unggah Bank Soal (.json)</h2>
-            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Unggah file bank soal berformat JSON untuk memulai simulasi ujian CAT.</p>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900">1. Pilih Soal</h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Paket 2 dari JSON project ini dipilih otomatis. Unggah file JSON lain jika ingin memakai paket soal berbeda.</p>
           </div>
 
           <!-- Dropzone -->
-          <div id="dropzone" class="flex-1 min-h-[200px] flex flex-col items-center justify-center border-2 border-dashed border-slate-300 hover:border-blue-500 bg-slate-50/70 hover:bg-blue-50/40 rounded-2xl p-6 text-center transition cursor-pointer relative">
+          <div id="dropzone" class="order-3 min-h-[130px] flex flex-col items-center justify-center border-2 border-dashed border-slate-300 hover:border-blue-500 bg-slate-50/70 hover:bg-blue-50/40 rounded-2xl p-4 text-center transition cursor-pointer relative">
             <input type="file" id="json-file-input" accept=".json,application/json" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
             <div class="w-14 h-14 rounded-2xl bg-navy-100 text-navy-800 flex items-center justify-center mb-3">
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
             </div>
-            <p class="text-sm sm:text-base font-bold text-slate-800">Seret &amp; lepas file <span class="text-blue-600">.json</span> di sini, atau klik untuk memilih file</p>
-            <p class="text-xs text-slate-500 mt-1">Mendukung soal TWK, TIU (termasuk gambar SVG figural), TKP, Hint, dan Pembahasan.</p>
+            <p class="text-sm font-bold text-slate-800">Atau unggah bank soal lain <span class="text-blue-600">(.json)</span></p>
+            <p class="text-xs text-slate-500 mt-1">Seret dan lepas file di sini, atau klik untuk memilih.</p>
           </div>
 
           <!-- Error Box -->
-          <div id="upload-error" class="hidden mt-4 p-4 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs sm:text-sm flex items-start gap-2.5">
+          <div id="upload-error" class="order-2 hidden mt-4 p-4 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs sm:text-sm flex items-start gap-2.5">
             <svg class="w-5 h-5 shrink-0 text-red-500 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             <div id="upload-error-text"></div>
           </div>
 
           <!-- Loaded Bank Summary (Hidden until valid JSON uploaded) -->
-          <div id="loaded-bank-card" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 fade-in">
+          <div id="loaded-bank-card" class="order-1 hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 fade-in">
             <div class="flex items-start justify-between gap-3">
               <div class="flex items-start gap-3">
                 <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                 </div>
                 <div>
-                  <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-200 text-emerald-900 mb-1">Bank Soal Valid &amp; Siap</span>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-200 text-emerald-900 mb-1">Paket Soal Terpilih &amp; Siap</span>
                   <h3 id="bank-title" class="text-sm sm:text-base font-bold text-slate-900">-</h3>
                   <p id="bank-meta-sub" class="text-xs text-slate-600 mt-0.5">-</p>
                 </div>
@@ -258,7 +258,7 @@
               <span>Mulai Simulasi Ujian</span>
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
             </button>
-            <p id="start-helper-text" class="text-xs text-center text-slate-500 mt-2">Unggah file Bank Soal (.json) yang valid terlebih dahulu untuk mengaktifkan tombol mulai.</p>
+            <p id="start-helper-text" class="text-xs text-center text-slate-500 mt-2">Bank soal bawaan sedang dimuat. Anda juga dapat mengunggah file JSON sendiri.</p>
           </div>
         </section>
       </div>
@@ -616,6 +616,7 @@
     // =========================================================================
     window.onload = function () {
       setupFileUpload();
+      loadBundledBank();
       document.addEventListener('fullscreenchange', updateFullscreenButtons);
 
       // Navigasi keyboard (Panah Kiri = Sebelumnya, Panah Kanan = Berikutnya)
@@ -696,6 +697,31 @@
           e.target.value = '';
         }
       });
+    }
+
+    async function loadBundledBank() {
+      if (!['http:', 'https:'].includes(window.location.protocol)) {
+        document.getElementById('start-helper-text').textContent =
+          'Unggah file Bank Soal (.json) yang valid terlebih dahulu untuk mengaktifkan tombol mulai.';
+        return;
+      }
+
+      const errBox = document.getElementById('upload-error');
+      const errText = document.getElementById('upload-error-text');
+
+      try {
+        const response = await fetch('./bank_soal_skd_cpns_2026_paket2_fixed.json');
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+        const check = validateAndNormalizeBank(await response.json());
+        if (!check.valid) throw new Error(check.error);
+
+        uploadedBank = check.data;
+        updateUploadedBankUI();
+      } catch (error) {
+        errText.textContent = 'Bank soal bawaan gagal dimuat. Unggah file JSON secara manual untuk memulai. (' + error.message + ')';
+        errBox.classList.remove('hidden');
+      }
     }
 
     function handleJSONFile(file) {
